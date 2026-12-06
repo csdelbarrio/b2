@@ -1,0 +1,815 @@
+{
+ "part": 4,
+ "title": "Key word transformation",
+ "items": [
+  {
+   "id": "p4-01",
+   "tags": [
+    "modal perfect"
+   ],
+   "first": "I'm sure Tom forgot about the meeting.",
+   "key": "MUST",
+   "start": "Tom",
+   "end": "about the meeting.",
+   "answers": [
+    "must have forgotten",
+    "must've forgotten"
+   ],
+   "explanation": "For a confident guess about the past, use must + have + past participle. Forget → forgotten."
+  },
+  {
+   "id": "p4-02",
+   "tags": [
+    "modal perfect"
+   ],
+   "first": "It's impossible that Sarah saw you yesterday – she was in Paris.",
+   "key": "CAN'T",
+   "start": "Sarah",
+   "end": "you yesterday – she was in Paris.",
+   "answers": [
+    "can't have seen"
+   ],
+   "explanation": "For something you are sure did NOT happen, use can't + have + past participle. 'Can't' counts as two words, so this is four words."
+  },
+  {
+   "id": "p4-03",
+   "tags": [
+    "modal perfect"
+   ],
+   "first": "Perhaps Jack took the wrong train.",
+   "key": "MIGHT",
+   "start": "Jack",
+   "end": "the wrong train.",
+   "answers": [
+    "might have taken",
+    "might've taken"
+   ],
+   "explanation": "Might + have + past participle expresses a possibility in the past. Take → taken."
+  },
+  {
+   "id": "p4-04",
+   "tags": [
+    "modal perfect"
+   ],
+   "first": "It was a mistake for you not to tell me about the problem.",
+   "key": "SHOULD",
+   "start": "You",
+   "end": "me about the problem.",
+   "answers": [
+    "should have told",
+    "should've told"
+   ],
+   "explanation": "Should + have + past participle criticises something that did not happen in the past."
+  },
+  {
+   "id": "p4-05",
+   "tags": [
+    "modal perfect"
+   ],
+   "first": "It wasn't necessary for you to bring a present, but thank you!",
+   "key": "NEED",
+   "start": "You",
+   "end": "a present, but thank you!",
+   "answers": [
+    "needn't have brought",
+    "need not have brought",
+    "didn't need to bring",
+    "did not need to bring"
+   ],
+   "explanation": "Needn't have + past participle means you did it, but it was unnecessary. Bring → brought."
+  },
+  {
+   "id": "p4-06",
+   "tags": [
+    "wish"
+   ],
+   "first": "I regret not studying harder for the test.",
+   "key": "WISH",
+   "start": "I",
+   "end": "harder for the test.",
+   "answers": [
+    "wish I had studied",
+    "wish I'd studied"
+   ],
+   "explanation": "To regret the past, use wish + past perfect (had + past participle)."
+  },
+  {
+   "id": "p4-07",
+   "tags": [
+    "wish"
+   ],
+   "first": "It's a pity I didn't go to the party.",
+   "key": "WISH",
+   "start": "I",
+   "end": "to the party.",
+   "answers": [
+    "wish I had gone",
+    "wish I'd gone"
+   ],
+   "explanation": "A past regret takes wish + had done. Go → gone."
+  },
+  {
+   "id": "p4-08",
+   "tags": [
+    "wish"
+   ],
+   "first": "I'm sorry I said that to her.",
+   "key": "WISH",
+   "start": "I",
+   "end": "that to her.",
+   "answers": [
+    "wish I hadn't said",
+    "wish I had not said",
+    "wish I'd not said"
+   ],
+   "explanation": "Regret about something you did: wish + hadn't + past participle. 'Hadn't' counts as two words, so this is five."
+  },
+  {
+   "id": "p4-09",
+   "tags": [
+    "suggest"
+   ],
+   "first": "'Why don't we take a taxi?' said Anna.",
+   "key": "SUGGESTED",
+   "start": "Anna",
+   "end": "a taxi.",
+   "answers": [
+    "suggested taking",
+    "suggested that we take",
+    "suggested we take",
+    "suggested that we should take",
+    "suggested we should take",
+    "suggested getting",
+    "suggested that we get",
+    "suggested we get"
+   ],
+   "explanation": "Suggest + -ing, or suggest (that) + subject + base verb. Never 'suggested us to take'."
+  },
+  {
+   "id": "p4-10",
+   "tags": [
+    "suggest"
+   ],
+   "first": "'You should see a doctor,' Mark told me.",
+   "key": "SUGGESTED",
+   "start": "Mark",
+   "end": "a doctor.",
+   "answers": [
+    "suggested that I see",
+    "suggested I see",
+    "suggested that I should see",
+    "suggested I should see",
+    "suggested seeing"
+   ],
+   "explanation": "Suggest (that) + person + base verb (or should + verb). 'Suggested me to see' is a common mistake."
+  },
+  {
+   "id": "p4-11",
+   "tags": [
+    "suggest"
+   ],
+   "first": "My teacher advised me to read more in English.",
+   "key": "SUGGESTED",
+   "start": "My teacher",
+   "end": "more in English.",
+   "answers": [
+    "suggested that I read",
+    "suggested I read",
+    "suggested that I should read",
+    "suggested I should read",
+    "suggested reading"
+   ],
+   "explanation": "Advise + object + to-infinitive becomes suggest (that) + subject + verb, or suggest + -ing."
+  },
+  {
+   "id": "p4-12",
+   "tags": [
+    "suggest"
+   ],
+   "first": "It was Peter's idea to have a picnic.",
+   "key": "SUGGESTED",
+   "start": "Peter",
+   "end": "a picnic.",
+   "answers": [
+    "suggested having",
+    "suggested that we have",
+    "suggested we have",
+    "suggested that we should have",
+    "suggested we should have",
+    "suggested going on",
+    "suggested we go on",
+    "suggested that we go on"
+   ],
+   "explanation": "Suggest + -ing (suggested having) or suggest (that) + subject + verb."
+  },
+  {
+   "id": "p4-13",
+   "tags": [
+    "be used to"
+   ],
+   "first": "Living in a big city still feels strange to me.",
+   "key": "USED",
+   "start": "I",
+   "end": "in a big city yet.",
+   "answers": [
+    "am not used to living",
+    "'m not used to living"
+   ],
+   "explanation": "Be used to + -ing means be familiar with something. After 'to' here, use the -ing form."
+  },
+  {
+   "id": "p4-14",
+   "tags": [
+    "be used to"
+   ],
+   "first": "Getting up early is normal for me now.",
+   "key": "USED",
+   "start": "I",
+   "end": "up early now.",
+   "answers": [
+    "am used to getting",
+    "have got used to getting",
+    "have become used to getting",
+    "have grown used to getting"
+   ],
+   "explanation": "Be/get used to + -ing: 'to' is a preposition here, so it is followed by getting, not get."
+  },
+  {
+   "id": "p4-15",
+   "tags": [
+    "be used to"
+   ],
+   "first": "When I was a child, I often played in the street.",
+   "key": "USED",
+   "start": "As a child, I",
+   "end": "in the street.",
+   "answers": [
+    "used to play",
+    "often used to play",
+    "used to often play"
+   ],
+   "explanation": "Used to + base verb describes past habits. Do not confuse it with be used to + -ing."
+  },
+  {
+   "id": "p4-16",
+   "tags": [
+    "passive reporting"
+   ],
+   "first": "People say that the castle is haunted.",
+   "key": "SAID",
+   "start": "The castle",
+   "end": "haunted.",
+   "answers": [
+    "is said to be"
+   ],
+   "explanation": "People say that X is… becomes X is said to be… (passive reporting verb + to-infinitive)."
+  },
+  {
+   "id": "p4-17",
+   "tags": [
+    "passive reporting"
+   ],
+   "first": "People believe that the thief escaped through a window.",
+   "key": "BELIEVED",
+   "start": "The thief",
+   "end": "through a window.",
+   "answers": [
+    "is believed to have escaped"
+   ],
+   "explanation": "The escape is in the past but the belief is now, so use is believed + to have + past participle."
+  },
+  {
+   "id": "p4-18",
+   "tags": [
+    "passive reporting"
+   ],
+   "first": "Experts think that the painting is worth millions.",
+   "key": "THOUGHT",
+   "start": "The painting",
+   "end": "worth millions.",
+   "answers": [
+    "is thought to be"
+   ],
+   "explanation": "Passive reporting structure: subject + is thought + to be."
+  },
+  {
+   "id": "p4-19",
+   "tags": [
+    "passive reporting"
+   ],
+   "first": "It is reported that the president is ill.",
+   "key": "REPORTED",
+   "start": "The president",
+   "end": "ill.",
+   "answers": [
+    "is reported to be"
+   ],
+   "explanation": "It is reported that X is… becomes X is reported to be…"
+  },
+  {
+   "id": "p4-20",
+   "tags": [
+    "passive reporting"
+   ],
+   "first": "Everyone knows that he was a brilliant student.",
+   "key": "KNOWN",
+   "start": "He",
+   "end": "a brilliant student.",
+   "answers": [
+    "is known to have been"
+   ],
+   "explanation": "The knowing is now and the past fact is earlier, so use is known + to have been."
+  },
+  {
+   "id": "p4-21",
+   "tags": [
+    "such/so"
+   ],
+   "first": "The film was so boring that I fell asleep.",
+   "key": "SUCH",
+   "start": "It was",
+   "end": "that I fell asleep.",
+   "answers": [
+    "such a boring film",
+    "such a boring movie"
+   ],
+   "explanation": "Such + a + adjective + singular noun + that. 'So' goes with an adjective alone."
+  },
+  {
+   "id": "p4-22",
+   "tags": [
+    "such/so"
+   ],
+   "first": "The weather was so lovely that we ate outside.",
+   "key": "SUCH",
+   "start": "It was",
+   "end": "weather that we ate outside.",
+   "answers": [
+    "such lovely"
+   ],
+   "explanation": "Weather is uncountable, so there is no 'a': such + adjective + uncountable noun."
+  },
+  {
+   "id": "p4-23",
+   "tags": [
+    "such/so"
+   ],
+   "first": "She is such a fast runner that nobody can catch her.",
+   "key": "SO",
+   "start": "She runs",
+   "end": "nobody can catch her.",
+   "answers": [
+    "so fast that",
+    "so quickly that",
+    "so fast",
+    "so quickly"
+   ],
+   "explanation": "So + adverb + (that). 'Runs fast' is the verb form of 'a fast runner'."
+  },
+  {
+   "id": "p4-24",
+   "tags": [
+    "such/so"
+   ],
+   "first": "There were so many people that we couldn't get in.",
+   "key": "SUCH",
+   "start": "There were",
+   "end": "people that we couldn't get in.",
+   "answers": [
+    "such a lot of",
+    "such a large number of",
+    "such a huge number of",
+    "such a great number of"
+   ],
+   "explanation": "So many + plural noun = such a lot of + plural noun."
+  },
+  {
+   "id": "p4-25",
+   "tags": [
+    "unless"
+   ],
+   "first": "If you don't hurry, you'll miss the bus.",
+   "key": "UNLESS",
+   "start": "You'll miss the bus",
+   "end": ".",
+   "answers": [
+    "unless you hurry",
+    "unless you hurry up"
+   ],
+   "explanation": "Unless means 'if … not', so the verb after unless is positive: unless you hurry."
+  },
+  {
+   "id": "p4-26",
+   "tags": [
+    "unless"
+   ],
+   "first": "We'll play tennis tomorrow if it doesn't rain.",
+   "key": "UNLESS",
+   "start": "We'll play tennis tomorrow",
+   "end": ".",
+   "answers": [
+    "unless it rains",
+    "unless it is raining",
+    "unless it's raining"
+   ],
+   "explanation": "If it doesn't rain = unless it rains. Use the present tense after unless, not will."
+  },
+  {
+   "id": "p4-27",
+   "tags": [
+    "unless"
+   ],
+   "first": "I won't lend you the money if you don't promise to pay it back.",
+   "key": "UNLESS",
+   "start": "I won't lend you the money",
+   "end": "to pay it back.",
+   "answers": [
+    "unless you promise"
+   ],
+   "explanation": "Unless + positive verb replaces if + negative verb."
+  },
+  {
+   "id": "p4-28",
+   "tags": [
+    "since/for"
+   ],
+   "first": "I last saw Emma three years ago.",
+   "key": "FOR",
+   "start": "I",
+   "end": "three years.",
+   "answers": [
+    "haven't seen Emma for",
+    "have not seen Emma for",
+    "haven't seen her for",
+    "have not seen her for"
+   ],
+   "explanation": "Last + past simple + ago becomes present perfect negative + for + period of time."
+  },
+  {
+   "id": "p4-29",
+   "tags": [
+    "since/for"
+   ],
+   "first": "We started living here in 2015.",
+   "key": "SINCE",
+   "start": "We",
+   "end": "2015.",
+   "answers": [
+    "have lived here since",
+    "have been living here since",
+    "'ve lived here since"
+   ],
+   "explanation": "Use the present perfect with since + a point in time (2015)."
+  },
+  {
+   "id": "p4-30",
+   "tags": [
+    "since/for"
+   ],
+   "first": "It's two years since I last went abroad.",
+   "key": "BEEN",
+   "start": "I",
+   "end": "abroad for two years.",
+   "answers": [
+    "haven't been",
+    "have not been"
+   ],
+   "explanation": "It's two years since I last… = I haven't … for two years (present perfect negative)."
+  },
+  {
+   "id": "p4-31",
+   "tags": [
+    "too/enough"
+   ],
+   "first": "The box was so heavy that I couldn't lift it.",
+   "key": "TOO",
+   "start": "The box was",
+   "end": "lift.",
+   "answers": [
+    "too heavy for me to"
+   ],
+   "explanation": "Too + adjective + for + person + to-infinitive. Don't repeat 'it' at the end."
+  },
+  {
+   "id": "p4-32",
+   "tags": [
+    "too/enough"
+   ],
+   "first": "He isn't old enough to drive.",
+   "key": "TOO",
+   "start": "He is",
+   "end": "drive.",
+   "answers": [
+    "too young to"
+   ],
+   "explanation": "Not old enough = too young. Too goes before the adjective."
+  },
+  {
+   "id": "p4-33",
+   "tags": [
+    "too/enough"
+   ],
+   "first": "The water was too cold for us to swim in.",
+   "key": "ENOUGH",
+   "start": "The water wasn't",
+   "end": "swim in.",
+   "answers": [
+    "warm enough for us to",
+    "warm enough to",
+    "hot enough for us to",
+    "hot enough to"
+   ],
+   "explanation": "Enough goes AFTER the adjective: warm enough (for us) to."
+  },
+  {
+   "id": "p4-34",
+   "tags": [
+    "too/enough"
+   ],
+   "first": "This coffee is too hot to drink.",
+   "key": "ENOUGH",
+   "start": "This coffee isn't",
+   "end": "drink.",
+   "answers": [
+    "cool enough to",
+    "cold enough to",
+    "cool enough for me to",
+    "cold enough for me to"
+   ],
+   "explanation": "Too hot = not cool enough. Adjective + enough + to-infinitive."
+  },
+  {
+   "id": "p4-35",
+   "tags": [
+    "passive"
+   ],
+   "first": "They are building a new hospital in the town.",
+   "key": "BEING",
+   "start": "A new hospital",
+   "end": "in the town.",
+   "answers": [
+    "is being built"
+   ],
+   "explanation": "Present continuous passive: is/are + being + past participle."
+  },
+  {
+   "id": "p4-36",
+   "tags": [
+    "passive"
+   ],
+   "first": "Someone has to repair the roof before winter.",
+   "key": "REPAIRED",
+   "start": "The roof",
+   "end": "before winter.",
+   "answers": [
+    "has to be repaired",
+    "must be repaired",
+    "needs to be repaired",
+    "will have to be repaired",
+    "should be repaired"
+   ],
+   "explanation": "Modal passive: has to / must + be + past participle."
+  },
+  {
+   "id": "p4-37",
+   "tags": [
+    "passive",
+    "causative"
+   ],
+   "first": "A mechanic checked my car for me.",
+   "key": "HAD",
+   "start": "I",
+   "end": "by a mechanic.",
+   "answers": [
+    "had my car checked"
+   ],
+   "explanation": "Causative have: have + object + past participle, for a service someone else does for you."
+  },
+  {
+   "id": "p4-38",
+   "tags": [
+    "passive"
+   ],
+   "first": "Nobody has cleaned this room for weeks.",
+   "key": "BEEN",
+   "start": "This room",
+   "end": "for weeks.",
+   "answers": [
+    "hasn't been cleaned",
+    "has not been cleaned"
+   ],
+   "explanation": "Present perfect passive: has (not) + been + past participle."
+  },
+  {
+   "id": "p4-39",
+   "tags": [
+    "modal perfect"
+   ],
+   "first": "I'm sure the door was locked – I checked it.",
+   "key": "CAN'T",
+   "start": "The door",
+   "end": "unlocked – I checked it.",
+   "answers": [
+    "can't have been"
+   ],
+   "explanation": "Can't + have + been for a past situation you are sure was not true."
+  },
+  {
+   "id": "p4-40",
+   "tags": [
+    "modal perfect"
+   ],
+   "first": "Maybe Lucy didn't hear the phone.",
+   "key": "MAY",
+   "start": "Lucy",
+   "end": "the phone.",
+   "answers": [
+    "may not have heard"
+   ],
+   "explanation": "May not + have + past participle = perhaps something didn't happen."
+  },
+  {
+   "id": "p4-41",
+   "tags": [
+    "modal perfect"
+   ],
+   "first": "Why didn't you tell me you were ill?",
+   "key": "OUGHT",
+   "start": "You",
+   "end": "me you were ill.",
+   "answers": [
+    "ought to have told"
+   ],
+   "explanation": "Ought to + have + past participle criticises a past action, like should have."
+  },
+  {
+   "id": "p4-42",
+   "tags": [
+    "modal perfect"
+   ],
+   "first": "It's possible that the letter got lost in the post.",
+   "key": "COULD",
+   "start": "The letter",
+   "end": "lost in the post.",
+   "answers": [
+    "could have got",
+    "could have been",
+    "could have gotten",
+    "could've got",
+    "could've been"
+   ],
+   "explanation": "Could + have + past participle = a past possibility. Got lost / been lost both work."
+  },
+  {
+   "id": "p4-43",
+   "tags": [
+    "wish"
+   ],
+   "first": "I'm sorry I can't speak Japanese.",
+   "key": "WISH",
+   "start": "I",
+   "end": "Japanese.",
+   "answers": [
+    "wish I could speak",
+    "wish I spoke"
+   ],
+   "explanation": "For a present regret, use wish + past simple or could: wish I could speak."
+  },
+  {
+   "id": "p4-44",
+   "tags": [
+    "wish"
+   ],
+   "first": "It's a shame you're leaving so soon.",
+   "key": "WISH",
+   "start": "I",
+   "end": "leaving so soon.",
+   "answers": [
+    "wish you weren't",
+    "wish you were not"
+   ],
+   "explanation": "Present regret: wish + past form. 'Weren't' counts as two words."
+  },
+  {
+   "id": "p4-45",
+   "tags": [
+    "passive"
+   ],
+   "first": "They will announce the results next week.",
+   "key": "BE",
+   "start": "The results",
+   "end": "next week.",
+   "answers": [
+    "will be announced",
+    "are going to be announced"
+   ],
+   "explanation": "Future passive: will + be + past participle."
+  },
+  {
+   "id": "p4-46",
+   "tags": [
+    "comparatives"
+   ],
+   "first": "My brother isn't as tall as me.",
+   "key": "THAN",
+   "start": "I",
+   "end": "my brother.",
+   "answers": [
+    "am taller than",
+    "'m taller than"
+   ],
+   "explanation": "Not as tall as = (the other person) is taller than."
+  },
+  {
+   "id": "p4-47",
+   "tags": [
+    "past perfect"
+   ],
+   "first": "It was the first time I had seen snow.",
+   "key": "NEVER",
+   "start": "I",
+   "end": "snow before.",
+   "answers": [
+    "had never seen",
+    "'d never seen"
+   ],
+   "explanation": "It was the first time… = I had never done it before (past perfect)."
+  },
+  {
+   "id": "p4-48",
+   "tags": [
+    "linkers"
+   ],
+   "first": "The concert was cancelled because of the storm.",
+   "key": "DUE",
+   "start": "The concert was cancelled",
+   "end": "storm.",
+   "answers": [
+    "due to the"
+   ],
+   "explanation": "Due to = because of. Both are followed by a noun."
+  },
+  {
+   "id": "p4-49",
+   "tags": [
+    "modals"
+   ],
+   "first": "You mustn't touch the paintings.",
+   "key": "ALLOWED",
+   "start": "You",
+   "end": "the paintings.",
+   "answers": [
+    "are not allowed to touch",
+    "aren't allowed to touch",
+    "'re not allowed to touch"
+   ],
+   "explanation": "Mustn't = are not allowed to. Allowed is followed by to + base verb."
+  },
+  {
+   "id": "p4-50",
+   "tags": [
+    "preferences"
+   ],
+   "first": "I'd prefer to stay at home tonight.",
+   "key": "RATHER",
+   "start": "I",
+   "end": "at home tonight.",
+   "answers": [
+    "would rather stay",
+    "'d rather stay"
+   ],
+   "explanation": "Would rather + base verb (no 'to'): I'd rather stay."
+  },
+  {
+   "id": "p4-51",
+   "tags": [
+    "linkers"
+   ],
+   "first": "The match continued despite the rain.",
+   "key": "ALTHOUGH",
+   "start": "The match continued",
+   "end": "raining.",
+   "answers": [
+    "although it was",
+    "although it kept",
+    "although it was still"
+   ],
+   "explanation": "Despite + noun becomes although + subject + verb (although it was raining)."
+  },
+  {
+   "id": "p4-52",
+   "tags": [
+    "phrasal verbs"
+   ],
+   "first": "I'm looking forward to the holiday very much.",
+   "key": "WAIT",
+   "start": "I",
+   "end": "for the holiday.",
+   "answers": [
+    "can't wait",
+    "cannot wait"
+   ],
+   "explanation": "Can't wait (for) = be very excited about something in the future. 'Can't' counts as two words."
+  }
+ ]
+}

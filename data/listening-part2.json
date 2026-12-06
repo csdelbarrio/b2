@@ -1,0 +1,119 @@
+{
+  "part": 2,
+  "sets": [
+    {
+      "id": "l2-1",
+      "title": "A ranger at Seal Bay",
+      "context": "You will hear a woman called Emma Clarke talking about her work as a ranger at a nature reserve. For questions 1–10, complete the sentences with a word or short phrase.",
+      "names": {"F": "Emma"},
+      "script": [
+        {"s":"F","t":"Good morning, everyone. My name's Emma Clarke, and I've worked as a ranger at Seal Bay Nature Reserve for six years. People often assume I studied biology, but in fact my degree was in geography, and I only became interested in wildlife when I volunteered here one summer."},
+        {"s":"F","t":"The reserve covers about twelve square kilometres. Most visitors come to see the seals, of course, but my own favourite residents are the puffins, which nest on the cliffs from April to July."},
+        {"s":"F","t":"A typical day for me starts at half past six. The first job is always checking the fences, because if a gate's been left open, sheep from the neighbouring farm get in and damage the nests. After that, I usually lead a guided walk. We used to do these twice a day, but now there's only one, at eleven o'clock, because more people prefer to explore on their own with our app."},
+        {"s":"F","t":"One of the biggest challenges we face is litter. You might expect the main problem to be plastic bottles, but actually what we find most of on the beach is fishing net. It's dangerous for the seals, which can get trapped in it."},
+        {"s":"F","t":"In winter, the work changes completely. The seals have their pups between November and January, and during that time the beach is closed to the public. Instead, people can watch them from a special hide on the cliff top, which has big windows and even heating."},
+        {"s":"F","t":"We rely a lot on volunteers. At the moment we have about forty regular volunteers, and they do everything from counting birds to running the shop. If you're interested in volunteering, you don't need any special qualifications, but you do need to be reasonably fit, because a lot of the work involves walking on sand, which is much harder than it sounds."},
+        {"s":"F","t":"Finally, a few rules. Dogs are allowed on the reserve, but they must be kept on a lead at all times. And please don't feed the seals – I know it's tempting, but human food makes them ill. Our visitor centre is open every day except Christmas Day, and there's a café there that serves excellent soup. Thank you."}
+      ],
+      "questions": [
+        {"before":"Emma's university degree was in","after":".","answers":["geography"],"explanation":"'People often assume I studied biology, but in fact my degree was in geography.'"},
+        {"before":"Emma's favourite birds on the reserve are the","after":".","answers":["puffins","puffin"],"explanation":"'My own favourite residents are the puffins.' Most visitors come for the seals."},
+        {"before":"Every morning, Emma's first job is to check the","after":".","answers":["fences","fence"],"explanation":"'The first job is always checking the fences.'"},
+        {"before":"The guided walk now takes place once a day, at","after":".","answers":["eleven o'clock","11 o'clock","eleven","11","11:00","11.00","11am","11 am","eleven am"],"explanation":"'We used to do these twice a day, but now there's only one, at eleven o'clock.'"},
+        {"before":"The most common type of litter on the beach is","after":".","answers":["fishing net","fishing nets","fishing-net","fishing-nets"],"explanation":"'You might expect… plastic bottles, but actually what we find most of… is fishing net.'"},
+        {"before":"In winter, visitors can watch the seal pups from a","after":"on the cliff top.","answers":["hide","special hide"],"explanation":"'People can watch them from a special hide on the cliff top.'"},
+        {"before":"The reserve currently has about","after":"regular volunteers.","answers":["forty","40"],"explanation":"'At the moment we have about forty regular volunteers.'"},
+        {"before":"Volunteers need to be fit because they often have to walk on","after":".","answers":["sand"],"explanation":"'A lot of the work involves walking on sand.'"},
+        {"before":"Dogs must always be kept on a","after":".","answers":["lead","leash"],"explanation":"'They must be kept on a lead at all times.'"},
+        {"before":"The visitor centre is closed only on","after":".","answers":["Christmas Day","Christmas"],"explanation":"'Open every day except Christmas Day.'"}
+      ]
+    },
+    {
+      "id": "l2-2",
+      "title": "Breakfast on wheels",
+      "context": "You will hear a man called Raj talking about running a street food van. For questions 1–10, complete the sentences with a word or short phrase.",
+      "names": {"M": "Raj"},
+      "script": [
+        {"s":"M","t":"Hi, I'm Raj, and for the past three years I've run a street food van selling Indian breakfasts. People always guess I used to be a chef, but before this I was actually a primary school teacher, for nearly ten years."},
+        {"s":"M","t":"The idea came from my grandmother's recipes, especially her dosa, which is a kind of rice pancake, crispy on the outside and soft in the middle."},
+        {"s":"M","t":"Buying the van was the easy part. The hardest thing was getting a licence from the council, which took nearly five months and a lot of forms."},
+        {"s":"M","t":"I'm usually at the market by five in the morning, because the best spot, near the station entrance, goes to whoever arrives first. Commuters are my best customers."},
+        {"s":"M","t":"My best-selling item isn't actually the dosa – it's the chai, our spiced tea. On cold mornings I sell over two hundred cups."},
+        {"s":"M","t":"Weather affects everything. Rain is bad, obviously, but the worst is wind, because it blows the gas flame out and the customers' napkins all over the street."},
+        {"s":"M","t":"I use social media to tell customers where I'll be each day. I tried Facebook at first, but most of my customers are students, so now I mainly use Instagram."},
+        {"s":"M","t":"One thing that surprised me was how much paperwork there is. I spend about ten hours a week on accounts and orders, which is time I'd much rather spend cooking."},
+        {"s":"M","t":"Last year we won an award in the city's street food competition. We were up against forty other vans, and we won the prize for best breakfast. I still can't quite believe it."},
+        {"s":"M","t":"Next spring, I'm hoping to open a small café, although I'll keep the van for festivals and markets. I don't think I could give it up completely."}
+      ],
+      "questions": [
+        {"before":"Before starting the business, Raj worked as a","after":".","answers":["primary school teacher","teacher","school teacher","schoolteacher","primary teacher"],"explanation":"'People always guess I used to be a chef, but… I was actually a primary school teacher.'"},
+        {"before":"Raj describes a dosa as a kind of","after":".","answers":["rice pancake","pancake"],"explanation":"'Her dosa, which is a kind of rice pancake.'"},
+        {"before":"The most difficult part of starting the business was getting a","after":".","answers":["licence","license"],"explanation":"'Buying the van was the easy part. The hardest thing was getting a licence.'"},
+        {"before":"Raj tries to get a place near the","after":".","answers":["station entrance","station"],"explanation":"'The best spot, near the station entrance, goes to whoever arrives first.'"},
+        {"before":"Raj's best-selling product is","after":".","answers":["chai","spiced tea","the chai","chai tea"],"explanation":"'My best-selling item isn't actually the dosa – it's the chai, our spiced tea.'"},
+        {"before":"The type of weather that causes the most problems is","after":".","answers":["wind","strong wind","windy weather"],"explanation":"'Rain is bad, obviously, but the worst is wind.'"},
+        {"before":"Raj now mainly uses","after":"to tell customers where he will be.","answers":["Instagram"],"explanation":"'I tried Facebook at first… so now I mainly use Instagram.'"},
+        {"before":"Raj spends about","after":"a week doing paperwork.","answers":["ten hours","10 hours","10 hrs"],"explanation":"'I spend about ten hours a week on accounts and orders.'"},
+        {"before":"Last year, Raj's van won the prize for best","after":".","answers":["breakfast"],"explanation":"'We won the prize for best breakfast.' Forty is the number of other vans."},
+        {"before":"Next spring, Raj hopes to open a","after":".","answers":["small café","café","small cafe","cafe"],"explanation":"'Next spring, I'm hoping to open a small café.'"}
+      ]
+    },
+    {
+      "id": "l2-3",
+      "title": "Cycling the length of Portugal",
+      "context": "You will hear a woman called Clara talking about a cycling trip. For questions 1–10, complete the sentences with a word or short phrase.",
+      "names": {"F": "Clara"},
+      "script": [
+        {"s":"F","t":"Last summer, my sister and I cycled the length of Portugal, from the north to the south – about nine hundred kilometres in total."},
+        {"s":"F","t":"We'd planned to do it in three weeks, but in the end it took us twenty-five days, because my sister hurt her knee on the fourth day and we had to rest for a while."},
+        {"s":"F","t":"We stayed mostly in small guesthouses. We'd brought a tent as well, but we only used it twice, so in hindsight we should have left it at home. It was the heaviest thing we carried."},
+        {"s":"F","t":"The most beautiful part of the route was in the north, where the road follows the river through vineyards. I'd go back just for that."},
+        {"s":"F","t":"The hardest part wasn't the hills, as we'd expected, but the heat. In the south, it was often thirty-eight degrees by midday. So we changed our routine: we started cycling at dawn and rested in the afternoons, which made a huge difference."},
+        {"s":"F","t":"We ate incredibly well. My favourite meal was grilled sardines in a tiny fishing village, with bread and a tomato salad."},
+        {"s":"F","t":"People were so kind. One evening, when every guesthouse in a town was full, a farmer let us sleep in his barn and his wife brought us breakfast in the morning."},
+        {"s":"F","t":"I wrote a blog during the trip, which a few friends read, and I'm now writing a guidebook with practical advice for other cyclists. I hope it'll be out next year."}
+      ],
+      "questions": [
+        {"before":"The total distance of the trip was about","after":"kilometres.","answers":["nine hundred","900"],"explanation":"'About nine hundred kilometres in total.'"},
+        {"before":"In the end, the trip took","after":"days.","answers":["twenty-five","twenty five","25"],"explanation":"'We'd planned to do it in three weeks, but in the end it took us twenty-five days.'"},
+        {"before":"Clara's sister injured her","after":".","answers":["knee"],"explanation":"'My sister hurt her knee on the fourth day.'"},
+        {"before":"The item Clara wishes they had left at home was the","after":".","answers":["tent"],"explanation":"'We only used it twice, so… we should have left it at home.'"},
+        {"before":"The most beautiful part of the route went through","after":".","answers":["vineyards","the vineyards","vineyard"],"explanation":"'The road follows the river through vineyards.'"},
+        {"before":"The biggest difficulty on the trip was the","after":".","answers":["heat"],"explanation":"'The hardest part wasn't the hills, as we'd expected, but the heat.'"},
+        {"before":"To deal with the problem, they started cycling at","after":".","answers":["dawn"],"explanation":"'We started cycling at dawn and rested in the afternoons.'"},
+        {"before":"Clara's favourite meal was","after":".","answers":["grilled sardines","sardines"],"explanation":"'My favourite meal was grilled sardines.'"},
+        {"before":"When they couldn't find a room, a","after":"helped them.","answers":["farmer"],"explanation":"'A farmer let us sleep in his barn.'"},
+        {"before":"Clara is now writing a","after":"for other cyclists.","answers":["guidebook","guide book","guide"],"explanation":"She wrote a blog during the trip, but she is 'now writing a guidebook'."}
+      ]
+    },
+    {
+      "id": "l2-4",
+      "title": "The car park garden",
+      "context": "You will hear a man called Peter talking about a community garden. For questions 1–10, complete the sentences with a word or short phrase.",
+      "names": {"M": "Peter"},
+      "script": [
+        {"s":"M","t":"About five years ago, a group of us noticed that an old car park behind the library had been empty for years. It was full of weeds and broken glass, and we thought it could be something better."},
+        {"s":"M","t":"It took eighteen months to get permission from the council, mostly because nobody was sure who actually owned the land."},
+        {"s":"M","t":"We started with just six members, mostly retired people. Now there are over a hundred, and the youngest is only four years old."},
+        {"s":"M","t":"Because the ground was concrete, we couldn't plant directly into it, so we built raised beds out of old wooden pallets that a local builder gave us."},
+        {"s":"M","t":"The vegetable that grows best here, surprisingly, isn't tomatoes but courgettes. We grow far more than we can possibly eat, so we give the extra produce to a local food bank."},
+        {"s":"M","t":"Every Saturday morning we run workshops. The most popular has been the one on composting – people are fascinated by how quickly kitchen waste turns into soil."},
+        {"s":"M","t":"Our biggest problem isn't vandalism, which everyone expected, but slugs. They eat absolutely everything, especially young lettuces."},
+        {"s":"M","t":"Water was an issue at first, but now we collect rainwater from the library roof, which gives us more than enough for most of the year."},
+        {"s":"M","t":"Next year we're planning to build a greenhouse, so that we can grow things right through the winter. We're raising money for it now, so any donations are very welcome."}
+      ],
+      "questions": [
+        {"before":"The garden was created on an old","after":"behind the library.","answers":["car park","carpark","parking lot"],"explanation":"'An old car park behind the library had been empty for years.'"},
+        {"before":"Getting permission from the council took","after":".","answers":["eighteen months","18 months"],"explanation":"'It took eighteen months to get permission.'"},
+        {"before":"At the beginning, the garden had","after":"members.","answers":["six","6"],"explanation":"'We started with just six members.' A hundred is the number now."},
+        {"before":"Plants are grown in","after":"made from old pallets.","answers":["raised beds","beds"],"explanation":"'We built raised beds out of old wooden pallets.'"},
+        {"before":"The vegetable that grows best in the garden is","after":".","answers":["courgettes","courgette","zucchini","zucchinis"],"explanation":"'Isn't tomatoes but courgettes.'"},
+        {"before":"Extra vegetables are given to a local","after":".","answers":["food bank","foodbank"],"explanation":"'We give the extra produce to a local food bank.'"},
+        {"before":"The most popular workshop is about","after":".","answers":["composting","compost"],"explanation":"'The most popular has been the one on composting.'"},
+        {"before":"The biggest problem in the garden is","after":".","answers":["slugs","slug"],"explanation":"'Our biggest problem isn't vandalism… but slugs.'"},
+        {"before":"Rainwater is collected from the","after":".","answers":["library roof","roof","roof of the library"],"explanation":"'We collect rainwater from the library roof.'"},
+        {"before":"Next year, the group plans to build a","after":".","answers":["greenhouse","green house"],"explanation":"'Next year we're planning to build a greenhouse.'"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,692 @@
+{
+ "part": 3,
+ "title": "Word formation",
+ "items": [
+  {
+   "id": "p3-01",
+   "tags": [
+    "-ful/-fully",
+    "word class"
+   ],
+   "text": "She spoke ___ about her years working in Africa – you could see how much she loved it.",
+   "word": "PASSION",
+   "answers": [
+    "passionately"
+   ],
+   "explanation": "The gap describes the verb 'spoke', so you need an adverb: passion → passionate → passionately."
+  },
+  {
+   "id": "p3-02",
+   "tags": [
+    "noun suffix",
+    "word class"
+   ],
+   "text": "The ___ of the new bridge took three years.",
+   "word": "CONSTRUCT",
+   "answers": [
+    "construction"
+   ],
+   "explanation": "After 'the' and before 'of' you need a noun: construct → construction."
+  },
+  {
+   "id": "p3-03",
+   "tags": [
+    "negative prefix"
+   ],
+   "text": "His handwriting is so bad that it's completely ___.",
+   "word": "READ",
+   "answers": [
+    "unreadable"
+   ],
+   "explanation": "Negative adjective: un- + read + -able. 'Completely' signals a strong negative."
+  },
+  {
+   "id": "p3-04",
+   "tags": [
+    "negative prefix"
+   ],
+   "text": "It's ___ to park here – you'll get a fine.",
+   "word": "LEGAL",
+   "answers": [
+    "illegal"
+   ],
+   "explanation": "Adjectives starting with L usually take il-: illegal, illogical."
+  },
+  {
+   "id": "p3-05",
+   "tags": [
+    "negative prefix"
+   ],
+   "text": "Leaving the baby alone was a very ___ thing to do.",
+   "word": "RESPONSIBLE",
+   "answers": [
+    "irresponsible"
+   ],
+   "explanation": "Adjectives starting with R usually take ir-: irresponsible, irregular."
+  },
+  {
+   "id": "p3-06",
+   "tags": [
+    "negative prefix",
+    "noun suffix"
+   ],
+   "text": "There's been a ___ – I booked a single room, not a double.",
+   "word": "UNDERSTAND",
+   "answers": [
+    "misunderstanding"
+   ],
+   "explanation": "After 'a' you need a noun. Mis- means 'wrongly': misunderstanding."
+  },
+  {
+   "id": "p3-07",
+   "tags": [
+    "-ful/-fully"
+   ],
+   "text": "She was very ___ for all the help we gave her.",
+   "word": "THANK",
+   "answers": [
+    "thankful"
+   ],
+   "explanation": "After 'very' you need an adjective: thank + -ful (one L)."
+  },
+  {
+   "id": "p3-08",
+   "tags": [
+    "-ful/-fully",
+    "word class"
+   ],
+   "text": "The concert was a ___ success.",
+   "word": "WONDER",
+   "answers": [
+    "wonderful"
+   ],
+   "explanation": "Between 'a' and a noun you need an adjective: wonderful (only one L at the end)."
+  },
+  {
+   "id": "p3-09",
+   "tags": [
+    "-ful/-fully",
+    "word class"
+   ],
+   "text": "He ___ completed the race despite his injury.",
+   "word": "SUCCESS",
+   "answers": [
+    "successfully"
+   ],
+   "explanation": "The gap modifies the verb 'completed', so you need an adverb: successful + -ly = successfully (double L)."
+  },
+  {
+   "id": "p3-10",
+   "tags": [
+    "-ful/-fully"
+   ],
+   "text": "The children played ___ in the garden all afternoon.",
+   "word": "PEACE",
+   "answers": [
+    "peacefully"
+   ],
+   "explanation": "Adverb after the verb 'played': peaceful → peacefully (-ful + -ly = -fully)."
+  },
+  {
+   "id": "p3-11",
+   "tags": [
+    "-ful/-fully"
+   ],
+   "text": "Be ___ with that knife – it's very sharp.",
+   "word": "CARE",
+   "answers": [
+    "careful"
+   ],
+   "explanation": "After 'be' you need an adjective: careful (adjective -ful has one L)."
+  },
+  {
+   "id": "p3-12",
+   "tags": [
+    "-ful/-fully",
+    "word class"
+   ],
+   "text": "He ___ left the front door unlocked all night.",
+   "word": "CARE",
+   "answers": [
+    "carelessly"
+   ],
+   "explanation": "An adverb describes how he left it; the meaning is negative: careless → carelessly."
+  },
+  {
+   "id": "p3-13",
+   "tags": [
+    "noun suffix",
+    "word class"
+   ],
+   "text": "There's a ___ of nurses, so the hospital is hiring.",
+   "word": "SHORT",
+   "answers": [
+    "shortage"
+   ],
+   "explanation": "After 'a' and before 'of' you need a noun: short → shortage."
+  },
+  {
+   "id": "p3-14",
+   "tags": [
+    "noun suffix"
+   ],
+   "text": "Her ___ surprised everyone – she gave back the wallet with all the money in it.",
+   "word": "HONEST",
+   "answers": [
+    "honesty"
+   ],
+   "explanation": "After 'her' you need a noun: honest → honesty."
+  },
+  {
+   "id": "p3-15",
+   "tags": [
+    "noun suffix"
+   ],
+   "text": "We were impressed by the ___ of the hotel staff.",
+   "word": "KIND",
+   "answers": [
+    "kindness"
+   ],
+   "explanation": "Noun after 'the': kind + -ness."
+  },
+  {
+   "id": "p3-16",
+   "tags": [
+    "noun suffix"
+   ],
+   "text": "His ___ grew after the TV show, and now everyone recognises him.",
+   "word": "POPULAR",
+   "answers": [
+    "popularity"
+   ],
+   "explanation": "Noun after 'his': popular + -ity."
+  },
+  {
+   "id": "p3-17",
+   "tags": [
+    "noun suffix"
+   ],
+   "text": "The ___ of the new phone is very limited – most shops have sold out.",
+   "word": "AVAILABLE",
+   "answers": [
+    "availability"
+   ],
+   "explanation": "Adjectives ending in -able form nouns in -ability."
+  },
+  {
+   "id": "p3-18",
+   "tags": [
+    "noun suffix"
+   ],
+   "text": "She showed great ___ in a very difficult situation.",
+   "word": "CALM",
+   "answers": [
+    "calmness"
+   ],
+   "explanation": "After the adjective 'great' you need a noun: calm + -ness."
+  },
+  {
+   "id": "p3-19",
+   "tags": [
+    "noun suffix"
+   ],
+   "text": "His ___ to the team's success was enormous.",
+   "word": "CONTRIBUTE",
+   "answers": [
+    "contribution"
+   ],
+   "explanation": "Noun after 'his': contribute → contribution."
+  },
+  {
+   "id": "p3-20",
+   "tags": [
+    "noun suffix"
+   ],
+   "text": "You need your parents' ___ to go on the school trip.",
+   "word": "PERMIT",
+   "answers": [
+    "permission"
+   ],
+   "explanation": "Noun after a possessive: permit → permission."
+  },
+  {
+   "id": "p3-21",
+   "tags": [
+    "word class"
+   ],
+   "text": "The ___ of the new museum was a great day for the town.",
+   "word": "OPEN",
+   "answers": [
+    "opening"
+   ],
+   "explanation": "Noun after 'the': the opening (ceremony) of something."
+  },
+  {
+   "id": "p3-22",
+   "tags": [
+    "noun suffix"
+   ],
+   "text": "We need to find a ___ to this problem quickly.",
+   "word": "SOLVE",
+   "answers": [
+    "solution"
+   ],
+   "explanation": "Noun after 'a': solve → solution."
+  },
+  {
+   "id": "p3-23",
+   "tags": [
+    "noun suffix"
+   ],
+   "text": "Winning the cup was the team's greatest ___.",
+   "word": "ACHIEVE",
+   "answers": [
+    "achievement"
+   ],
+   "explanation": "Noun after the adjective 'greatest': achieve + -ment."
+  },
+  {
+   "id": "p3-24",
+   "tags": [
+    "noun suffix"
+   ],
+   "text": "Reading is my favourite form of ___.",
+   "word": "ENJOY",
+   "answers": [
+    "enjoyment"
+   ],
+   "explanation": "Noun after 'of': enjoy + -ment."
+  },
+  {
+   "id": "p3-25",
+   "tags": [
+    "negative prefix",
+    "noun suffix"
+   ],
+   "text": "The ___ between the two countries got worse and they closed the border.",
+   "word": "AGREE",
+   "answers": [
+    "disagreement"
+   ],
+   "explanation": "A negative noun is needed: dis- + agree + -ment."
+  },
+  {
+   "id": "p3-26",
+   "tags": [
+    "negative prefix"
+   ],
+   "text": "He was ___ with his exam results and asked to take it again.",
+   "word": "SATISFY",
+   "answers": [
+    "dissatisfied",
+    "unsatisfied"
+   ],
+   "explanation": "A negative adjective: dis- + satisfied (note the double S)."
+  },
+  {
+   "id": "p3-27",
+   "tags": [
+    "noun suffix"
+   ],
+   "text": "The ___ of the plan was what made it so effective.",
+   "word": "SIMPLE",
+   "answers": [
+    "simplicity"
+   ],
+   "explanation": "Noun after 'the': simple → simplicity."
+  },
+  {
+   "id": "p3-28",
+   "tags": [
+    "negative prefix"
+   ],
+   "text": "It was an ___ evening – I'll remember it all my life.",
+   "word": "FORGET",
+   "answers": [
+    "unforgettable"
+   ],
+   "explanation": "Un- + forget + -able, with a double T. 'An' tells you the word starts with a vowel."
+  },
+  {
+   "id": "p3-29",
+   "tags": [
+    "negative prefix"
+   ],
+   "text": "Many people find the new rules ___ because only a few workers benefit.",
+   "word": "FAIR",
+   "answers": [
+    "unfair"
+   ],
+   "explanation": "The meaning is negative, so add un-."
+  },
+  {
+   "id": "p3-30",
+   "tags": [
+    "negative prefix"
+   ],
+   "text": "The waiter was very ___ – he didn't even say hello.",
+   "word": "POLITE",
+   "answers": [
+    "impolite"
+   ],
+   "explanation": "Adjectives starting with P or M usually take im-: impolite, impossible."
+  },
+  {
+   "id": "p3-31",
+   "tags": [
+    "negative prefix"
+   ],
+   "text": "It's ___ that he will come tonight – he's ill.",
+   "word": "LIKELY",
+   "answers": [
+    "unlikely"
+   ],
+   "explanation": "Negative meaning: un- + likely."
+  },
+  {
+   "id": "p3-32",
+   "tags": [
+    "negative prefix"
+   ],
+   "text": "Your answer is ___ – try again.",
+   "word": "CORRECT",
+   "answers": [
+    "incorrect"
+   ],
+   "explanation": "The negative of 'correct' is incorrect (in-)."
+  },
+  {
+   "id": "p3-33",
+   "tags": [
+    "negative prefix"
+   ],
+   "text": "I'm sorry, but finishing it in one day is ___.",
+   "word": "POSSIBLE",
+   "answers": [
+    "impossible"
+   ],
+   "explanation": "P → im-: impossible."
+  },
+  {
+   "id": "p3-34",
+   "tags": [
+    "word class"
+   ],
+   "text": "This is a very ___ matter, so please don't discuss it with anyone.",
+   "word": "SENSE",
+   "answers": [
+    "sensitive"
+   ],
+   "explanation": "Adjective before 'matter': sensitive = needing care (not 'sensible', which means reasonable)."
+  },
+  {
+   "id": "p3-35",
+   "tags": [
+    "negative prefix"
+   ],
+   "text": "His comments were completely ___ to the discussion, so the chair ignored them.",
+   "word": "RELEVANT",
+   "answers": [
+    "irrelevant"
+   ],
+   "explanation": "R → ir-: irrelevant (double R)."
+  },
+  {
+   "id": "p3-36",
+   "tags": [
+    "negative prefix"
+   ],
+   "text": "She ___ the instructions and took the wrong train.",
+   "word": "READ",
+   "answers": [
+    "misread"
+   ],
+   "explanation": "Mis- means 'wrongly'. The past tense of misread is spelt the same."
+  },
+  {
+   "id": "p3-37",
+   "tags": [
+    "negative prefix",
+    "word class"
+   ],
+   "text": "I'm really ___ with the way the company treated me.",
+   "word": "APPOINT",
+   "answers": [
+    "disappointed"
+   ],
+   "explanation": "Adjective for feelings: dis- + appoint + -ed (one S, double P)."
+  },
+  {
+   "id": "p3-38",
+   "tags": [
+    "word class"
+   ],
+   "text": "There was a ___ improvement in his English – he now speaks almost fluently.",
+   "word": "SIGNIFY",
+   "answers": [
+    "significant"
+   ],
+   "explanation": "Between 'a' and a noun you need an adjective: significant."
+  },
+  {
+   "id": "p3-39",
+   "tags": [
+    "word class"
+   ],
+   "text": "Everyone likes her – she has a very ___ personality.",
+   "word": "ATTRACT",
+   "answers": [
+    "attractive"
+   ],
+   "explanation": "Adjective after 'very' and before a noun: attractive."
+  },
+  {
+   "id": "p3-40",
+   "tags": [
+    "-ful/-fully",
+    "word class"
+   ],
+   "text": "She is a ___ swimmer – she won three medals last year.",
+   "word": "SUCCESS",
+   "answers": [
+    "successful"
+   ],
+   "explanation": "Adjective before a noun: successful (one L at the end)."
+  },
+  {
+   "id": "p3-41",
+   "tags": [
+    "word class"
+   ],
+   "text": "The ___ were delighted with their prizes.",
+   "word": "WIN",
+   "answers": [
+    "winners"
+   ],
+   "explanation": "A plural noun for people ('were'): win → winner → winners (double N)."
+  },
+  {
+   "id": "p3-42",
+   "tags": [
+    "word class"
+   ],
+   "text": "We had a ___ discussion about politics and nobody agreed.",
+   "word": "HEAT",
+   "answers": [
+    "heated"
+   ],
+   "explanation": "Adjective: a heated discussion is an angry or emotional one."
+  },
+  {
+   "id": "p3-43",
+   "tags": [
+    "noun suffix"
+   ],
+   "text": "The ___ of the exam made her nervous.",
+   "word": "DIFFICULT",
+   "answers": [
+    "difficulty"
+   ],
+   "explanation": "Noun after 'the': difficult → difficulty."
+  },
+  {
+   "id": "p3-44",
+   "tags": [
+    "word class"
+   ],
+   "text": "He answered all the questions ___ because he had studied hard.",
+   "word": "CONFIDENT",
+   "answers": [
+    "confidently"
+   ],
+   "explanation": "Adverb describing how he answered: confidently."
+  },
+  {
+   "id": "p3-45",
+   "tags": [
+    "word class"
+   ],
+   "text": "The film was ___ boring – I nearly fell asleep.",
+   "word": "INCREDIBLE",
+   "answers": [
+    "incredibly"
+   ],
+   "explanation": "An adverb is needed before the adjective 'boring': incredibly."
+  },
+  {
+   "id": "p3-46",
+   "tags": [
+    "noun suffix"
+   ],
+   "text": "Grandparents often have a lot of ___ to share.",
+   "word": "WISE",
+   "answers": [
+    "wisdom"
+   ],
+   "explanation": "Uncountable noun after 'a lot of': wise → wisdom."
+  },
+  {
+   "id": "p3-47",
+   "tags": [
+    "-ful/-fully"
+   ],
+   "text": "She's very ___ about getting the job – the interview went really well.",
+   "word": "HOPE",
+   "answers": [
+    "hopeful"
+   ],
+   "explanation": "Positive adjective: hope + -ful (one L)."
+  },
+  {
+   "id": "p3-48",
+   "tags": [
+    "word class"
+   ],
+   "text": "Don't worry – the treatment is completely ___; you won't feel a thing.",
+   "word": "PAIN",
+   "answers": [
+    "painless"
+   ],
+   "explanation": "-less means 'without': painless = without pain."
+  },
+  {
+   "id": "p3-49",
+   "tags": [
+    "word class"
+   ],
+   "text": "There is a ___ need for more teachers in rural areas.",
+   "word": "GROW",
+   "answers": [
+    "growing"
+   ],
+   "explanation": "Adjective between 'a' and 'need': growing."
+  },
+  {
+   "id": "p3-50",
+   "tags": [
+    "word class"
+   ],
+   "text": "We waited ___ for the doctor to come out.",
+   "word": "ANXIOUS",
+   "answers": [
+    "anxiously"
+   ],
+   "explanation": "Adverb describing how they waited: anxiously."
+  },
+  {
+   "id": "p3-51",
+   "tags": [
+    "negative prefix"
+   ],
+   "text": "The trip was completely ___ because nobody had planned anything.",
+   "word": "ORGANISE",
+   "answers": [
+    "disorganised",
+    "disorganized"
+   ],
+   "explanation": "Negative adjective: dis- + organised (British -ise or -ize are both accepted)."
+  },
+  {
+   "id": "p3-52",
+   "tags": [
+    "noun suffix",
+    "negative prefix"
+   ],
+   "text": "To my ___, the shop had sold out of the shoes I wanted.",
+   "word": "APPOINT",
+   "answers": [
+    "disappointment"
+   ],
+   "explanation": "After 'to my' you need a noun: disappointment."
+  },
+  {
+   "id": "p3-53",
+   "tags": [
+    "-ful/-fully"
+   ],
+   "text": "She sings ___ – you should hear her.",
+   "word": "BEAUTY",
+   "answers": [
+    "beautifully"
+   ],
+   "explanation": "Adverb after 'sings': beautiful + -ly = beautifully (double L)."
+  },
+  {
+   "id": "p3-54",
+   "tags": [
+    "-ful/-fully"
+   ],
+   "text": "This app is really ___ for learning new words.",
+   "word": "USE",
+   "answers": [
+    "useful"
+   ],
+   "explanation": "Adjective after 'really': useful (one L)."
+  },
+  {
+   "id": "p3-55",
+   "tags": [
+    "noun suffix"
+   ],
+   "text": "The ___ of the town centre will create hundreds of jobs.",
+   "word": "DEVELOP",
+   "answers": [
+    "development",
+    "redevelopment"
+   ],
+   "explanation": "Noun after 'the': develop + -ment."
+  },
+  {
+   "id": "p3-56",
+   "tags": [
+    "noun suffix"
+   ],
+   "text": "Can you tell the ___ between these two words?",
+   "word": "DIFFER",
+   "answers": [
+    "difference"
+   ],
+   "explanation": "Noun after 'the': differ → difference."
+  }
+ ]
+}

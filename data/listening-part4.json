@@ -1,0 +1,561 @@
+{
+ "part": 4,
+ "sets": [
+  {
+   "id": "l4-1",
+   "title": "A wildlife cameraman",
+   "context": "You will hear an interview with Daniel Reid, a wildlife cameraman. For questions 1–7, choose the best answer (A, B or C).",
+   "names": {
+    "I": "Interviewer",
+    "M": "Daniel"
+   },
+   "script": [
+    {
+     "s": "I",
+     "t": "My guest today is Daniel Reid, who has spent twenty years filming wildlife for television. Daniel, how did you get started?"
+    },
+    {
+     "s": "M",
+     "t": "Well, it wasn't through film school, which is what most people expect. I actually trained as a zoologist, and I was studying gorillas in Uganda when a film crew arrived to make a documentary. Their cameraman fell ill, and because I knew the gorillas and the forest so well, they asked me to help carry equipment. By the end of the trip I was operating a second camera. I never went back to research."
+    },
+    {
+     "s": "I",
+     "t": "People imagine your job is very exciting. Is it?"
+    },
+    {
+     "s": "M",
+     "t": "Some of the time. But I'd say ninety per cent of it is waiting. For a sequence about snow leopards, we spent seven weeks in the Himalayas and got about four minutes of usable film. And honestly, the waiting isn't the hardest part. You get used to being cold and bored. What I find really difficult is being away from my family for months at a time. I've missed more birthdays than I can count."
+    },
+    {
+     "s": "I",
+     "t": "Has technology changed the way you work?"
+    },
+    {
+     "s": "M",
+     "t": "Enormously. When I started, we carried heavy film cameras and could only record a few minutes before changing the film. Now we have tiny cameras we can leave in a nest for weeks, and drones that can follow a herd without disturbing it. Some people say technology has made the job easier, and in some ways it has. But I think the main difference is that it's made it possible to film behaviour that nobody had ever seen before – animals at night, deep underground, inside nests."
+    },
+    {
+     "s": "I",
+     "t": "There's been some criticism of wildlife programmes for staging scenes. What's your position on that?"
+    },
+    {
+     "s": "M",
+     "t": "It's a fair criticism, and the industry has had to become more honest. In the past, some programmes filmed animals in zoos and presented it as the wild without saying so. I think that's wrong. But there are cases where you have to film in controlled conditions – a baby animal being born underground, for instance. I don't have a problem with that as long as you tell the audience. The problem isn't the method; it's hiding it."
+    },
+    {
+     "s": "I",
+     "t": "You've worked with some very famous presenters. Who has influenced you most?"
+    },
+    {
+     "s": "M",
+     "t": "People always expect me to name one of the big TV stars, and I've learnt a lot from them. But the person who influenced me most was a local guide in Kenya called Joseph, who I worked with on my second film. He could read the landscape like a book. He taught me that if you understand an animal's daily routine, you don't need to chase it – you just go where it's going to be."
+    },
+    {
+     "s": "I",
+     "t": "What advice would you give young people who want to do your job?"
+    },
+    {
+     "s": "M",
+     "t": "Everybody asks about equipment – which camera should I buy? – and I always say it doesn't matter. Start with your phone. What matters is patience and knowledge. Learn about animals first: their behaviour, their habitats. Go to your local park and try to film a robin for a whole morning. If you can't stand doing that, this isn't the job for you."
+    },
+    {
+     "s": "I",
+     "t": "And what's next for you?"
+    },
+    {
+     "s": "M",
+     "t": "I'm working on a series about urban wildlife – foxes, peregrine falcons, that kind of thing. After years of travelling to remote places, it's quite a change to be filming ten minutes from my house. My kids are delighted. They even want to help."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How did Daniel become a wildlife cameraman?",
+     "options": [
+      "He was asked to help because of his local knowledge.",
+      "He was recommended by another researcher.",
+      "He studied filming at college."
+     ],
+     "answer": 0,
+     "explanation": "'Because I knew the gorillas and the forest so well, they asked me to help.' He says it wasn't through film school."
+    },
+    {
+     "q": "What does Daniel find hardest about his job?",
+     "options": [
+      "the long periods of waiting",
+      "the cold conditions",
+      "being separated from his family"
+     ],
+     "answer": 2,
+     "explanation": "'The waiting isn't the hardest part… What I find really difficult is being away from my family.'"
+    },
+    {
+     "q": "What is Daniel's view of new technology?",
+     "options": [
+      "It has made the job much less physically demanding.",
+      "It sometimes disturbs the animals being filmed.",
+      "It allows film-makers to show behaviour nobody had seen before."
+     ],
+     "answer": 2,
+     "explanation": "'The main difference is that it's made it possible to film behaviour that nobody had ever seen before.' Drones follow herds 'without disturbing' them."
+    },
+    {
+     "q": "What does Daniel think about filming animals in controlled conditions?",
+     "options": [
+      "It should be avoided whenever possible.",
+      "It is more common now than in the past.",
+      "It is acceptable if viewers are told about it."
+     ],
+     "answer": 2,
+     "explanation": "'I don't have a problem with that as long as you tell the audience. The problem isn't the method; it's hiding it.'"
+    },
+    {
+     "q": "Who influenced Daniel most?",
+     "options": [
+      "a guide he worked with early in his career",
+      "a famous television presenter",
+      "one of his university teachers"
+     ],
+     "answer": 0,
+     "explanation": "'The person who influenced me most was a local guide in Kenya called Joseph… on my second film.'"
+    },
+    {
+     "q": "What is Daniel's main advice to young people?",
+     "options": [
+      "Develop patience by filming common animals.",
+      "Study one particular species in depth.",
+      "Buy the best equipment you can afford."
+     ],
+     "answer": 0,
+     "explanation": "'What matters is patience and knowledge… try to film a robin for a whole morning.' He says equipment 'doesn't matter'."
+    },
+    {
+     "q": "What does Daniel say about his next project?",
+     "options": [
+      "His children will appear in it.",
+      "It will be filmed close to his home.",
+      "It will take him to a remote location."
+     ],
+     "answer": 1,
+     "explanation": "'It's quite a change to be filming ten minutes from my house.' His children want to help, not appear."
+    }
+   ]
+  },
+  {
+   "id": "l4-2",
+   "title": "The floating bookshop",
+   "context": "You will hear an interview with Ruth Bell, who runs a bookshop on a canal boat. For questions 1–7, choose the best answer (A, B or C).",
+   "names": {
+    "M": "Interviewer",
+    "F": "Ruth"
+   },
+   "script": [
+    {
+     "s": "M",
+     "t": "Ruth, how did the idea of a bookshop on a boat come about?"
+    },
+    {
+     "s": "F",
+     "t": "Partly by necessity. I'd worked in a bookshop in London for ten years and always dreamed of opening my own, but the rent for even a tiny shop was impossible. A friend half-jokingly suggested a boat, because mooring fees are so much cheaper than rent. I laughed at first. Then I did the sums."
+    },
+    {
+     "s": "M",
+     "t": "And was it difficult to set up?"
+    },
+    {
+     "s": "F",
+     "t": "The boat itself needed a lot of work – a new floor, and shelves that wouldn't let the books fall off when we moved. But the hardest part was something I hadn't thought about at all: damp. Books and water don't mix. I lost about two hundred books in the first winter before I put in a proper heating system."
+    },
+    {
+     "s": "M",
+     "t": "You move to a different town every few weeks, don't you? How does that affect the business?"
+    },
+    {
+     "s": "F",
+     "t": "It's the best and the worst thing about it. Every time we arrive somewhere new, there's a lot of curiosity, and sales are high for the first few days. But it means I never build up regular customers in the way a normal shop does. So I've started an online newsletter, and now some people actually plan to visit when we're nearby."
+    },
+    {
+     "s": "M",
+     "t": "What kind of books sell best?"
+    },
+    {
+     "s": "F",
+     "t": "I expected it to be travel books, given where we are, and they do sell. But by far the most popular section is children's books. Parents walking along the canal stop because their kids want to see inside the boat, and they rarely leave without buying something."
+    },
+    {
+     "s": "M",
+     "t": "Do you ever feel lonely, living and working on the boat?"
+    },
+    {
+     "s": "F",
+     "t": "People ask that a lot. I'm on my own most of the time, but I talk to dozens of people every day. And the canal community is very close – boat owners help each other out constantly. If anything, I have less time alone than I'd like. What I do sometimes miss is having a garden."
+    },
+    {
+     "s": "M",
+     "t": "Have you ever thought about giving up?"
+    },
+    {
+     "s": "F",
+     "t": "Once, seriously. In my second year, the canal froze for nearly a month and I couldn't move or open properly. I had almost no income and I was cold all the time. I'd actually written an advert to sell the boat. Then a local newspaper wrote a story about me being stuck in the ice, and suddenly people were walking for miles to buy books. That saved me."
+    },
+    {
+     "s": "M",
+     "t": "What's next?"
+    },
+    {
+     "s": "F",
+     "t": "I'd love to have a second boat, run by someone else, so that we could cover more of the country. But I'm in no hurry. I've learnt that this kind of business grows slowly, and that's fine."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why did Ruth decide to open her bookshop on a boat?",
+     "options": [
+      "She had always loved boats.",
+      "It cost much less than renting a shop.",
+      "She wanted to travel around the country."
+     ],
+     "answer": 1,
+     "explanation": "Shop rent 'was impossible' and mooring fees 'are so much cheaper'. Then she 'did the sums'."
+    },
+    {
+     "q": "What was the biggest problem when she set up the business?",
+     "options": [
+      "learning to steer the boat",
+      "fitting suitable shelves",
+      "keeping the books dry"
+     ],
+     "answer": 2,
+     "explanation": "'The hardest part was… damp. Books and water don't mix.' Shelves needed work but weren't the hardest part."
+    },
+    {
+     "q": "What does Ruth say about moving from place to place?",
+     "options": [
+      "Sales are highest at the end of each visit.",
+      "Customers are often sad when she leaves.",
+      "It makes it hard to build up regular customers."
+     ],
+     "answer": 2,
+     "explanation": "'It means I never build up regular customers.' Sales are high in the first few days, not at the end."
+    },
+    {
+     "q": "Which books sell best?",
+     "options": [
+      "travel books",
+      "second-hand classics",
+      "children's books"
+     ],
+     "answer": 2,
+     "explanation": "'I expected it to be travel books… But by far the most popular section is children's books.'"
+    },
+    {
+     "q": "How does Ruth feel about life on the boat?",
+     "options": [
+      "She misses her friends in London.",
+      "She would like more time to herself.",
+      "She often feels lonely."
+     ],
+     "answer": 1,
+     "explanation": "'If anything, I have less time alone than I'd like.' She misses a garden, not friends."
+    },
+    {
+     "q": "Why didn't Ruth sell the boat in her second year?",
+     "options": [
+      "The weather quickly improved.",
+      "A friend lent her some money.",
+      "Publicity brought her new customers."
+     ],
+     "answer": 2,
+     "explanation": "A newspaper story meant 'people were walking for miles to buy books. That saved me.'"
+    },
+    {
+     "q": "What does Ruth say about the future?",
+     "options": [
+      "She wants to go back to working in a shop.",
+      "She would like someone else to run a second boat.",
+      "She plans to expand the business quickly."
+     ],
+     "answer": 1,
+     "explanation": "'I'd love to have a second boat, run by someone else… But I'm in no hurry.'"
+    }
+   ]
+  },
+  {
+   "id": "l4-3",
+   "title": "The board game designer",
+   "context": "You will hear an interview with Tom Ashby, a board game designer. For questions 1–7, choose the best answer (A, B or C).",
+   "names": {
+    "I": "Interviewer",
+    "M": "Tom"
+   },
+   "script": [
+    {
+     "s": "I",
+     "t": "My guest is Tom Ashby, who has designed over thirty board games. Tom, how did you start?"
+    },
+    {
+     "s": "M",
+     "t": "I was a maths teacher, and I used to make simple games to help my students with things like fractions. They were much more enthusiastic about the games than about the lessons, which was slightly insulting! One of the parents worked for a games company and asked to see one. That game was never published, but the company offered me a job, and I took it."
+    },
+    {
+     "s": "I",
+     "t": "Where do your ideas come from?"
+    },
+    {
+     "s": "M",
+     "t": "Everywhere. People expect me to say other games, and I do play a lot of them, but honestly the best ideas come from ordinary life. My most successful game came from watching people trying to get on a crowded train. Who pushes, who waits, who gives up. I thought: there's a game in that."
+    },
+    {
+     "s": "I",
+     "t": "How long does it take to design a game?"
+    },
+    {
+     "s": "M",
+     "t": "The first version can take a weekend. Getting it right takes about two years, and most of that is testing. I've got a group of about twenty testers who play every version, and they're all brutally honest. The most useful ones aren't experienced gamers, actually – they're people who rarely play games. If they get confused, I know the rules need to be simpler."
+    },
+    {
+     "s": "I",
+     "t": "Board games have become very popular again. Why do you think that is?"
+    },
+    {
+     "s": "M",
+     "t": "A lot of people say it's a reaction against screens, and I'm sure that's part of it. But I think the main reason is social. A board game gives people a reason to sit round a table together for two hours. Friends who might struggle to have a long conversation can play a game and have a wonderful evening."
+    },
+    {
+     "s": "I",
+     "t": "What makes a game fail?"
+    },
+    {
+     "s": "M",
+     "t": "Usually it's trying to do too much. I've designed games with lovely artwork and clever ideas that just didn't sell, because there were too many rules. One of my early games came with a forty-page rulebook. I'm still embarrassed about it."
+    },
+    {
+     "s": "I",
+     "t": "Do you play games with your own family?"
+    },
+    {
+     "s": "M",
+     "t": "All the time, though my children are now old enough to beat me, which I find less amusing than they do. They're also my harshest critics. My daughter told me last month that my newest game was 'fine', which in teenage language means terrible. She was right, unfortunately. I've started it again from the beginning."
+    },
+    {
+     "s": "I",
+     "t": "Finally, any advice for people who'd like to design games?"
+    },
+    {
+     "s": "M",
+     "t": "Finish things. Lots of people have a brilliant idea, but very few turn it into something you can actually play. A finished bad game teaches you more than a perfect idea in your head."
+    }
+   ],
+   "questions": [
+    {
+     "q": "How did Tom begin his career in game design?",
+     "options": [
+      "Someone connected to his school offered him a job.",
+      "He won a game design competition.",
+      "A company published one of his classroom games."
+     ],
+     "answer": 0,
+     "explanation": "A student's parent worked for a games company, which 'offered me a job'. That game 'was never published'."
+    },
+    {
+     "q": "Where did the idea for Tom's most successful game come from?",
+     "options": [
+      "another game he enjoyed",
+      "watching how people behave",
+      "a suggestion from a student"
+     ],
+     "answer": 1,
+     "explanation": "It 'came from watching people trying to get on a crowded train'."
+    },
+    {
+     "q": "Why does Tom value testers who rarely play games?",
+     "options": [
+      "They are typical of the people who buy his games.",
+      "They show him when the rules are too complicated.",
+      "They are more honest than experienced players."
+     ],
+     "answer": 1,
+     "explanation": "'If they get confused, I know the rules need to be simpler.' All his testers are honest."
+    },
+    {
+     "q": "According to Tom, why are board games popular again?",
+     "options": [
+      "They help people enjoy time together.",
+      "People want to spend less time on screens.",
+      "They are cheaper than other entertainment."
+     ],
+     "answer": 0,
+     "explanation": "Screens are 'part of it. But I think the main reason is social.'"
+    },
+    {
+     "q": "Why is Tom embarrassed about one of his early games?",
+     "options": [
+      "Its artwork was poor.",
+      "It was too similar to another game.",
+      "Its rules were far too long."
+     ],
+     "answer": 2,
+     "explanation": "'One of my early games came with a forty-page rulebook. I'm still embarrassed about it.'"
+    },
+    {
+     "q": "What happened after Tom's daughter tried his newest game?",
+     "options": [
+      "She suggested a better idea.",
+      "She beat him easily.",
+      "He decided to start again."
+     ],
+     "answer": 2,
+     "explanation": "She called it 'fine' – meaning terrible – and 'I've started it again from the beginning.'"
+    },
+    {
+     "q": "What is Tom's advice to new designers?",
+     "options": [
+      "Only work on completely original ideas.",
+      "Complete your projects even if they aren't perfect.",
+      "Play as many different games as possible."
+     ],
+     "answer": 1,
+     "explanation": "'Finish things… A finished bad game teaches you more than a perfect idea in your head.'"
+    }
+   ]
+  },
+  {
+   "id": "l4-4",
+   "title": "Swimming the Channel at 52",
+   "context": "You will hear an interview with Grace Okoro, who swam the English Channel. For questions 1–7, choose the best answer (A, B or C).",
+   "names": {
+    "M": "Interviewer",
+    "F": "Grace"
+   },
+   "script": [
+    {
+     "s": "M",
+     "t": "Today I'm talking to Grace Okoro, who swam the English Channel last summer at the age of fifty-two. Grace, had you always been a swimmer?"
+    },
+    {
+     "s": "F",
+     "t": "Not at all. I only learnt to swim properly at forty-five, after my daughter laughed at me in a hotel pool. I could stay afloat, but that was about it. I took adult lessons, mostly to prove a point to her, and discovered I loved it."
+    },
+    {
+     "s": "M",
+     "t": "When did the Channel become a goal?"
+    },
+    {
+     "s": "F",
+     "t": "About three years later. I'd been doing open-water swims in a lake, and a woman I swam with had done the Channel twice. I asked her what it was like, expecting her to say it was terrible. She said it was the best day of her life. That was it, really."
+    },
+    {
+     "s": "M",
+     "t": "How did you train?"
+    },
+    {
+     "s": "F",
+     "t": "Mostly in cold water, because that's the real enemy. People focus on the distance – it's about thirty-four kilometres in a straight line – but the cold is what stops most swimmers. I swam in the sea all through the winter, starting with ten minutes and building up. My family thought I'd lost my mind."
+    },
+    {
+     "s": "M",
+     "t": "Tell us about the day itself."
+    },
+    {
+     "s": "F",
+     "t": "I set off from Dover at two in the morning, in darkness, which was strange and actually quite beautiful. The first six hours went well. Then the tide turned, and for about three hours I barely moved forward. That was the worst part – not pain, but frustration. You can see France and it just won't get any closer."
+    },
+    {
+     "s": "M",
+     "t": "Did you ever think about giving up?"
+    },
+    {
+     "s": "F",
+     "t": "Once. About ten hours in, I told my support boat I was finished. My coach shouted back, 'Fine – but swim to the boat first.' The boat was a hundred metres away. By the time I reached it, I'd changed my mind. He knew exactly what he was doing."
+    },
+    {
+     "s": "M",
+     "t": "And the finish?"
+    },
+    {
+     "s": "F",
+     "t": "Fourteen hours and twenty minutes after I started, I walked up a rocky beach in France. People imagine a big celebration, but there was nobody there – just some rocks and a confused seagull. Honestly, it was perfect."
+    },
+    {
+     "s": "M",
+     "t": "What's next?"
+    },
+    {
+     "s": "F",
+     "t": "Everyone expects me to say another big swim, but no. I've started coaching a group of beginners at my local pool – mostly women my age who never learnt to swim. Seeing them gain confidence gives me more satisfaction than the Channel did."
+    }
+   ],
+   "questions": [
+    {
+     "q": "Why did Grace start taking swimming lessons?",
+     "options": [
+      "She had always dreamed of swimming the Channel.",
+      "She wanted to prove something to her daughter.",
+      "Her doctor advised her to exercise more."
+     ],
+     "answer": 1,
+     "explanation": "Her daughter laughed at her, and she took lessons 'mostly to prove a point to her'."
+    },
+    {
+     "q": "What made Grace decide to swim the Channel?",
+     "options": [
+      "a conversation with an experienced swimmer",
+      "a challenge from her family",
+      "a documentary she had watched"
+     ],
+     "answer": 0,
+     "explanation": "A woman who had done it twice said 'it was the best day of her life'."
+    },
+    {
+     "q": "According to Grace, what stops most Channel swimmers?",
+     "options": [
+      "the cold",
+      "the distance",
+      "the strong currents"
+     ],
+     "answer": 0,
+     "explanation": "'People focus on the distance… but the cold is what stops most swimmers.'"
+    },
+    {
+     "q": "How did Grace feel during the worst part of the swim?",
+     "options": [
+      "in a great deal of pain",
+      "frightened by the darkness",
+      "frustrated by her lack of progress"
+     ],
+     "answer": 2,
+     "explanation": "'Not pain, but frustration. You can see France and it just won't get any closer.' The darkness was 'quite beautiful'."
+    },
+    {
+     "q": "What does Grace say about her coach?",
+     "options": [
+      "He told her it was time to stop.",
+      "He knew how to keep her going.",
+      "He swam beside her for part of the way."
+     ],
+     "answer": 1,
+     "explanation": "By making her swim to the boat first, he let her change her mind: 'He knew exactly what he was doing.'"
+    },
+    {
+     "q": "How does Grace describe the end of the swim?",
+     "options": [
+      "It was quiet, which she liked.",
+      "A large crowd was waiting for her.",
+      "It felt disappointing after so much effort."
+     ],
+     "answer": 0,
+     "explanation": "'There was nobody there… Honestly, it was perfect.'"
+    },
+    {
+     "q": "What is Grace doing now?",
+     "options": [
+      "teaching adults who are new to swimming",
+      "writing a book about her experience",
+      "training for another long swim"
+     ],
+     "answer": 0,
+     "explanation": "'I've started coaching a group of beginners… mostly women my age who never learnt to swim.'"
+    }
+   ]
+  }
+ ]
+}

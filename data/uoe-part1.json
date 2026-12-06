@@ -1,0 +1,728 @@
+{
+ "part": 1,
+ "title": "Multiple-choice cloze",
+ "items": [
+  {
+   "id": "p1-01",
+   "tags": [
+    "collocation"
+   ],
+   "text": "You need to pay more ___ to the instructions.",
+   "options": [
+    "attention",
+    "notice",
+    "care",
+    "interest"
+   ],
+   "answer": 0,
+   "explanation": "The fixed collocation is 'pay attention to'. We 'take care' and 'take notice', but we don't 'pay' them."
+  },
+  {
+   "id": "p1-02",
+   "tags": [
+    "collocation"
+   ],
+   "text": "Many tourists take ___ of the low prices in winter.",
+   "options": [
+    "profit",
+    "advantage",
+    "benefit",
+    "use"
+   ],
+   "answer": 1,
+   "explanation": "'Take advantage of' means use an opportunity. We say 'benefit from', 'profit from' and 'make use of'."
+  },
+  {
+   "id": "p1-03",
+   "tags": [
+    "collocation"
+   ],
+   "text": "It's hard to strike a ___ between work and family life.",
+   "options": [
+    "measure",
+    "balance",
+    "weight",
+    "level"
+   ],
+   "answer": 1,
+   "explanation": "'Strike a balance between A and B' is a fixed phrase meaning find a fair middle point."
+  },
+  {
+   "id": "p1-04",
+   "tags": [
+    "collocation"
+   ],
+   "text": "The new law will come into ___ on 1 January.",
+   "options": [
+    "strength",
+    "energy",
+    "force",
+    "power"
+   ],
+   "answer": 2,
+   "explanation": "A law 'comes into force' when it starts to apply. A government 'comes to power', not a law."
+  },
+  {
+   "id": "p1-05",
+   "tags": [
+    "show no sign of"
+   ],
+   "text": "The rain showed no ___ of stopping, so we stayed inside.",
+   "options": [
+    "signal",
+    "sign",
+    "mark",
+    "symptom"
+   ],
+   "answer": 1,
+   "explanation": "'Show no sign of + -ing' means there is no indication that something will happen."
+  },
+  {
+   "id": "p1-06",
+   "tags": [
+    "fewer/less"
+   ],
+   "text": "There were ___ people at the concert than we expected.",
+   "options": [
+    "lower",
+    "less",
+    "smaller",
+    "fewer"
+   ],
+   "answer": 3,
+   "explanation": "Use 'fewer' with countable plural nouns (people). 'Less' is for uncountable nouns."
+  },
+  {
+   "id": "p1-07",
+   "tags": [
+    "fewer/less"
+   ],
+   "text": "I'd like to spend ___ time on social media this year.",
+   "options": [
+    "less",
+    "smaller",
+    "lower",
+    "fewer"
+   ],
+   "answer": 0,
+   "explanation": "'Time' is uncountable, so we use 'less', not 'fewer'."
+  },
+  {
+   "id": "p1-08",
+   "tags": [
+    "rather than/instead of"
+   ],
+   "text": "___ of taking the bus, we decided to walk.",
+   "options": [
+    "Apart",
+    "Instead",
+    "Rather",
+    "Except"
+   ],
+   "answer": 1,
+   "explanation": "'Instead of + -ing' is correct. 'Rather' needs 'than' (rather than taking), not 'of'."
+  },
+  {
+   "id": "p1-09",
+   "tags": [
+    "rather than/instead of"
+   ],
+   "text": "We decided to walk ___ than wait for the bus.",
+   "options": [
+    "except",
+    "rather",
+    "instead",
+    "apart"
+   ],
+   "answer": 1,
+   "explanation": "'Rather than' is followed by 'than'; 'instead' needs 'of'. After 'rather than' a base verb (wait) is fine."
+  },
+  {
+   "id": "p1-10",
+   "tags": [
+    "phrasal verbs"
+   ],
+   "text": "The meeting has been ___ off until next week.",
+   "options": [
+    "taken",
+    "put",
+    "set",
+    "given"
+   ],
+   "answer": 1,
+   "explanation": "'Put off' means postpone, which matches 'until next week'."
+  },
+  {
+   "id": "p1-11",
+   "tags": [
+    "phrasal verbs"
+   ],
+   "text": "I can't ___ up with the noise from next door any longer.",
+   "options": [
+    "carry",
+    "bear",
+    "stand",
+    "put"
+   ],
+   "answer": 3,
+   "explanation": "'Put up with' means tolerate. 'Stand' and 'bear' have the same meaning but are not followed by 'up with'."
+  },
+  {
+   "id": "p1-12",
+   "tags": [
+    "phrasal verbs"
+   ],
+   "text": "She ___ up smoking last year and feels much healthier.",
+   "options": [
+    "threw",
+    "left",
+    "dropped",
+    "gave"
+   ],
+   "answer": 3,
+   "explanation": "'Give up' means stop doing a habit. The other verbs don't form this phrasal verb with 'up'."
+  },
+  {
+   "id": "p1-13",
+   "tags": [
+    "phrasal verbs"
+   ],
+   "text": "Could you look ___ my cat while I'm on holiday?",
+   "options": [
+    "at",
+    "into",
+    "for",
+    "after"
+   ],
+   "answer": 3,
+   "explanation": "'Look after' means take care of. 'Look for' = search, 'look into' = investigate."
+  },
+  {
+   "id": "p1-14",
+   "tags": [
+    "linkers"
+   ],
+   "text": "___ the bad weather, the flight left on time.",
+   "options": [
+    "Even",
+    "Although",
+    "However",
+    "Despite"
+   ],
+   "answer": 3,
+   "explanation": "'Despite' is followed by a noun phrase. 'Although' needs a clause (although the weather was bad)."
+  },
+  {
+   "id": "p1-15",
+   "tags": [
+    "linkers"
+   ],
+   "text": "I'll lend you my car ___ you drive carefully.",
+   "options": [
+    "provided",
+    "otherwise",
+    "unless",
+    "despite"
+   ],
+   "answer": 0,
+   "explanation": "'Provided (that)' means 'only if'. 'Unless' would mean 'if you don't drive carefully', which makes no sense."
+  },
+  {
+   "id": "p1-16",
+   "tags": [
+    "linkers"
+   ],
+   "text": "Take an umbrella ___ it rains later.",
+   "options": [
+    "so that",
+    "in case",
+    "even if",
+    "as long"
+   ],
+   "answer": 1,
+   "explanation": "'In case' means as a precaution because something might happen."
+  },
+  {
+   "id": "p1-17",
+   "tags": [
+    "collocation"
+   ],
+   "text": "He made a ___ effort to finish the report on time.",
+   "options": [
+    "determined",
+    "resolved",
+    "decided",
+    "firm"
+   ],
+   "answer": 0,
+   "explanation": "'Make a determined effort' is the natural collocation for trying very hard."
+  },
+  {
+   "id": "p1-18",
+   "tags": [
+    "collocation",
+    "make/do"
+   ],
+   "text": "The company has ___ a decision to close the factory.",
+   "options": [
+    "done",
+    "got",
+    "made",
+    "put"
+   ],
+   "answer": 2,
+   "explanation": "We 'make' (or 'take') a decision, never 'do' a decision."
+  },
+  {
+   "id": "p1-19",
+   "tags": [
+    "collocation",
+    "make/do"
+   ],
+   "text": "Can you ___ me a favour and post this letter?",
+   "options": [
+    "make",
+    "take",
+    "do",
+    "give"
+   ],
+   "answer": 2,
+   "explanation": "'Do someone a favour' is a fixed phrase."
+  },
+  {
+   "id": "p1-20",
+   "tags": [
+    "phrasal verbs"
+   ],
+   "text": "It's raining heavily, so the match is likely to be called ___.",
+   "options": [
+    "out",
+    "away",
+    "down",
+    "off"
+   ],
+   "answer": 3,
+   "explanation": "'Call off' means cancel."
+  },
+  {
+   "id": "p1-21",
+   "tags": [
+    "dependent prepositions"
+   ],
+   "text": "Doctors say that eating too much sugar can ___ to health problems.",
+   "options": [
+    "result",
+    "bring",
+    "cause",
+    "lead"
+   ],
+   "answer": 3,
+   "explanation": "'Lead to' means cause. We say 'cause problems' and 'result in problems' – without 'to'."
+  },
+  {
+   "id": "p1-22",
+   "tags": [
+    "confusing verbs"
+   ],
+   "text": "The price of petrol has ___ sharply this year.",
+   "options": [
+    "lifted",
+    "raised",
+    "arisen",
+    "risen"
+   ],
+   "answer": 3,
+   "explanation": "'Rise' (rose, risen) has no object. 'Raise' needs an object: they raised the price."
+  },
+  {
+   "id": "p1-23",
+   "tags": [
+    "confusing verbs"
+   ],
+   "text": "She ___ me of my grandmother – she has the same smile.",
+   "options": [
+    "memorises",
+    "remembers",
+    "recalls",
+    "reminds"
+   ],
+   "answer": 3,
+   "explanation": "'Remind someone of' means make someone think of. 'Remember' does not take this pattern."
+  },
+  {
+   "id": "p1-24",
+   "tags": [
+    "collocation"
+   ],
+   "text": "The film is ___ on a true story.",
+   "options": [
+    "founded",
+    "built",
+    "set",
+    "based"
+   ],
+   "answer": 3,
+   "explanation": "A film or book is 'based on' a true story."
+  },
+  {
+   "id": "p1-25",
+   "tags": [
+    "fixed phrases"
+   ],
+   "text": "Please ___ in mind that the shop closes early on Sundays.",
+   "options": [
+    "hold",
+    "carry",
+    "bear",
+    "take"
+   ],
+   "answer": 2,
+   "explanation": "'Bear in mind' (or 'keep in mind') means remember an important fact."
+  },
+  {
+   "id": "p1-26",
+   "tags": [
+    "fixed phrases"
+   ],
+   "text": "The two brothers look ___, but their personalities are very different.",
+   "options": [
+    "alike",
+    "likely",
+    "equal",
+    "same"
+   ],
+   "answer": 0,
+   "explanation": "'Look alike' means look similar. 'Same' needs 'the' (look the same)."
+  },
+  {
+   "id": "p1-27",
+   "tags": [
+    "linkers"
+   ],
+   "text": "Our team won the match ___ to a last-minute goal.",
+   "options": [
+    "grateful",
+    "since",
+    "because",
+    "thanks"
+   ],
+   "answer": 3,
+   "explanation": "'Thanks to + noun' gives a positive cause. 'Because' would need 'of'."
+  },
+  {
+   "id": "p1-28",
+   "tags": [
+    "fixed phrases"
+   ],
+   "text": "The museum is ___ of charge on Sundays.",
+   "options": [
+    "clear",
+    "empty",
+    "free",
+    "without"
+   ],
+   "answer": 2,
+   "explanation": "'Free of charge' means you don't have to pay."
+  },
+  {
+   "id": "p1-29",
+   "tags": [
+    "linkers"
+   ],
+   "text": "I'll give you a call ___ I get home.",
+   "options": [
+    "unless",
+    "until",
+    "during",
+    "once"
+   ],
+   "answer": 3,
+   "explanation": "'Once' means 'as soon as / after'. 'During' needs a noun, not a clause."
+  },
+  {
+   "id": "p1-30",
+   "tags": [
+    "collocation"
+   ],
+   "text": "His explanation didn't make ___ to me.",
+   "options": [
+    "sense",
+    "logic",
+    "reason",
+    "meaning"
+   ],
+   "answer": 0,
+   "explanation": "'Make sense' means be easy to understand or logical."
+  },
+  {
+   "id": "p1-31",
+   "tags": [
+    "phrasal verbs"
+   ],
+   "text": "We ran ___ of milk, so I went to the shop.",
+   "options": [
+    "off",
+    "out",
+    "away",
+    "over"
+   ],
+   "answer": 1,
+   "explanation": "'Run out of' means have none left."
+  },
+  {
+   "id": "p1-32",
+   "tags": [
+    "collocation"
+   ],
+   "text": "The government has promised to ___ action on pollution.",
+   "options": [
+    "take",
+    "do",
+    "make",
+    "put"
+   ],
+   "answer": 0,
+   "explanation": "'Take action' is the fixed collocation."
+  },
+  {
+   "id": "p1-33",
+   "tags": [
+    "collocation"
+   ],
+   "text": "He's not very good at ___ the truth.",
+   "options": [
+    "making",
+    "saying",
+    "telling",
+    "talking"
+   ],
+   "answer": 2,
+   "explanation": "We 'tell the truth' and 'tell a lie'."
+  },
+  {
+   "id": "p1-34",
+   "tags": [
+    "phrasal verbs"
+   ],
+   "text": "She came ___ with a brilliant idea for the project.",
+   "options": [
+    "in",
+    "over",
+    "up",
+    "out"
+   ],
+   "answer": 2,
+   "explanation": "'Come up with' means think of an idea or plan."
+  },
+  {
+   "id": "p1-35",
+   "tags": [
+    "fixed phrases"
+   ],
+   "text": "I can't ___ up my mind which dress to buy.",
+   "options": [
+    "set",
+    "put",
+    "take",
+    "make"
+   ],
+   "answer": 3,
+   "explanation": "'Make up your mind' means decide."
+  },
+  {
+   "id": "p1-36",
+   "tags": [
+    "fixed phrases"
+   ],
+   "text": "Dogs are not allowed, with the ___ of guide dogs.",
+   "options": [
+    "exception",
+    "exemption",
+    "omission",
+    "exclusion"
+   ],
+   "answer": 0,
+   "explanation": "'With the exception of' means except."
+  },
+  {
+   "id": "p1-37",
+   "tags": [
+    "fixed phrases"
+   ],
+   "text": "We should ___ the most of the sunny weather while it lasts.",
+   "options": [
+    "do",
+    "take",
+    "get",
+    "make"
+   ],
+   "answer": 3,
+   "explanation": "'Make the most of' means use an opportunity as well as possible."
+  },
+  {
+   "id": "p1-38",
+   "tags": [
+    "linkers"
+   ],
+   "text": "In ___ of the bad reviews, the film was a huge success.",
+   "options": [
+    "spite",
+    "regard",
+    "though",
+    "despite"
+   ],
+   "answer": 0,
+   "explanation": "'In spite of' = 'despite'. Never say 'in despite of' or 'despite of'."
+  },
+  {
+   "id": "p1-39",
+   "tags": [
+    "dependent prepositions"
+   ],
+   "text": "The number of students has increased ___ 20% this year.",
+   "options": [
+    "by",
+    "with",
+    "at",
+    "for"
+   ],
+   "answer": 0,
+   "explanation": "Use 'by' for the size of a change: increase by 20%. 'Increase to' gives the final figure."
+  },
+  {
+   "id": "p1-40",
+   "tags": [
+    "fixed phrases"
+   ],
+   "text": "It's no ___ complaining – nobody will listen.",
+   "options": [
+    "use",
+    "help",
+    "sense",
+    "worth"
+   ],
+   "answer": 0,
+   "explanation": "'It's no use + -ing' means it is pointless. We say 'it's not worth + -ing'."
+  },
+  {
+   "id": "p1-41",
+   "tags": [
+    "dependent prepositions"
+   ],
+   "text": "Prices vary ___ on the season.",
+   "options": [
+    "depending",
+    "counting",
+    "according",
+    "relying"
+   ],
+   "answer": 0,
+   "explanation": "'Depending on' means it changes according to. 'According' needs 'to'."
+  },
+  {
+   "id": "p1-42",
+   "tags": [
+    "fixed phrases"
+   ],
+   "text": "She burst ___ tears when she heard the news.",
+   "options": [
+    "with",
+    "out",
+    "into",
+    "in"
+   ],
+   "answer": 2,
+   "explanation": "'Burst into tears' means suddenly start crying."
+  },
+  {
+   "id": "p1-43",
+   "tags": [
+    "collocation"
+   ],
+   "text": "The new rules will ___ effect next month.",
+   "options": [
+    "bring",
+    "come",
+    "make",
+    "take"
+   ],
+   "answer": 3,
+   "explanation": "Rules 'take effect' or 'come into effect'. 'Come' would need 'into'."
+  },
+  {
+   "id": "p1-44",
+   "tags": [
+    "collocation"
+   ],
+   "text": "Could you ___ an eye on my bag for a minute?",
+   "options": [
+    "keep",
+    "put",
+    "hold",
+    "have"
+   ],
+   "answer": 0,
+   "explanation": "'Keep an eye on' means watch something to make sure it is safe."
+  },
+  {
+   "id": "p1-45",
+   "tags": [
+    "phrasal verbs"
+   ],
+   "text": "I'm fed ___ with waiting for him – let's go.",
+   "options": [
+    "off",
+    "out",
+    "up",
+    "down"
+   ],
+   "answer": 2,
+   "explanation": "'Fed up with' means bored or annoyed with something."
+  },
+  {
+   "id": "p1-46",
+   "tags": [
+    "fewer/less"
+   ],
+   "text": "This year ___ students failed the exam than last year.",
+   "options": [
+    "fewer",
+    "less",
+    "lesser",
+    "smaller"
+   ],
+   "answer": 0,
+   "explanation": "'Students' is countable plural, so we need 'fewer'."
+  },
+  {
+   "id": "p1-47",
+   "tags": [
+    "fewer/less"
+   ],
+   "text": "She has ___ experience than her colleagues, but she learns fast.",
+   "options": [
+    "lesser",
+    "fewer",
+    "smaller",
+    "less"
+   ],
+   "answer": 3,
+   "explanation": "'Experience' (meaning skill and knowledge) is uncountable, so use 'less'."
+  },
+  {
+   "id": "p1-48",
+   "tags": [
+    "collocation"
+   ],
+   "text": "The two companies have ___ an agreement after months of talks.",
+   "options": [
+    "reached",
+    "arrived",
+    "come",
+    "done"
+   ],
+   "answer": 0,
+   "explanation": "We 'reach an agreement' (or 'come to an agreement'). 'Arrive' would need 'at'."
+  }
+ ]
+}

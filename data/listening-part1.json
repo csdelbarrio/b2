@@ -1,0 +1,761 @@
+{
+ "part": 1,
+ "sets": [
+  {
+   "id": "l1-1",
+   "title": "Set 1",
+   "extracts": [
+    {
+     "context": "You hear two friends talking about a film they have just seen.",
+     "question": "What do they agree about?",
+     "options": [
+      "The story was confusing.",
+      "It was too long.",
+      "The scenery was impressive."
+     ],
+     "answer": 1,
+     "script": [
+      {
+       "s": "F",
+       "t": "So what did you think? I know you were looking forward to it."
+      },
+      {
+       "s": "M",
+       "t": "Honestly? The photography was stunning. Some of those mountain scenes were incredible. But the story lost me halfway through."
+      },
+      {
+       "s": "F",
+       "t": "Really? I thought the plot was the best part. All those twists. I didn't see the ending coming at all."
+      },
+      {
+       "s": "M",
+       "t": "Maybe. But two and a half hours is a lot. They could easily have cut forty minutes."
+      },
+      {
+       "s": "F",
+       "t": "You're right there. I was checking my watch by the end, which is never a good sign."
+      }
+     ],
+     "explanation": "He says they could have cut forty minutes; she replies 'You're right there'. Only he mentions the scenery, and she disagrees about the story."
+    },
+    {
+     "context": "You hear a woman leaving a phone message.",
+     "question": "Why is she calling?",
+     "options": [
+      "to cancel an appointment",
+      "to change the time of an appointment",
+      "to ask about a test result"
+     ],
+     "answer": 1,
+     "script": [
+      {
+       "s": "F",
+       "t": "Hi, this is Laura Pérez. I've got an appointment with Doctor Shah on Thursday at ten. It isn't that I can't come – I definitely still need to see her – but something's come up at work in the morning. Would there be anything later the same day, maybe after three? If not, Friday would also be fine. Could you call me back on this number? Thanks."
+      }
+     ],
+     "explanation": "'It isn't that I can't come… Would there be anything later the same day?' She wants a different time, not to cancel."
+    },
+    {
+     "context": "You hear a man talking about his first job.",
+     "question": "How did he feel at the end of his first week?",
+     "options": [
+      "relieved",
+      "disappointed",
+      "exhausted"
+     ],
+     "answer": 0,
+     "script": [
+      {
+       "s": "M",
+       "t": "My first job was in a hotel kitchen, washing up. Everyone told me it would be exhausting, and I suppose physically it was, but I was nineteen and had lots of energy. What I hadn't expected was how much the chefs shouted. I spent the first few days terrified of doing something wrong. So when the head chef came up to me on the Friday night, I thought, this is it, I'm getting fired. Instead he said, 'Good week. See you Monday.' I can't tell you what a weight off my shoulders that was."
+      }
+     ],
+     "explanation": "'A weight off my shoulders' = relieved. People said it would be exhausting, but he had lots of energy."
+    },
+    {
+     "context": "You hear two colleagues talking about a training course.",
+     "question": "What does the woman think about the course?",
+     "options": [
+      "It was too short to be useful.",
+      "It was too basic for her.",
+      "It was badly organised."
+     ],
+     "answer": 1,
+     "script": [
+      {
+       "s": "M",
+       "t": "How was the spreadsheet course yesterday?"
+      },
+      {
+       "s": "F",
+       "t": "Well, the trainer was great and everything ran perfectly – coffee, materials, all of it. The thing is, I already knew most of it. The first two hours were how to add up a column."
+      },
+      {
+       "s": "M",
+       "t": "Oh dear. I was going to sign up for the advanced one next month."
+      },
+      {
+       "s": "F",
+       "t": "That might suit you better. I wish I'd done that one."
+      }
+     ],
+     "explanation": "'I already knew most of it' and she wishes she'd done the advanced course. She praises the organisation."
+    },
+    {
+     "context": "You hear an announcement on local radio about a festival.",
+     "question": "What has changed about this year's festival?",
+     "options": [
+      "when it will take place",
+      "how much the tickets cost",
+      "where it will take place"
+     ],
+     "answer": 2,
+     "script": [
+      {
+       "s": "F",
+       "t": "And now some local news. The Riverside Food Festival returns this weekend, on Saturday and Sunday as always, and tickets are still just five pounds, with children free. The big news is that, after last year's flooding problems, it won't be in Riverside Park. Instead, the stalls will be in the old market square, just ten minutes' walk away. So don't go to the park by mistake!"
+      }
+     ],
+     "explanation": "It moves from Riverside Park to the market square. The days ('as always') and the price ('still') are the same."
+    },
+    {
+     "context": "You hear two friends talking about a hotel.",
+     "question": "Why did the man choose the hotel?",
+     "options": [
+      "A relative had recommended it.",
+      "It was good value for money.",
+      "It was close to the beach."
+     ],
+     "answer": 0,
+     "script": [
+      {
+       "s": "F",
+       "t": "The hotel looks lovely in your photos. How did you find it?"
+      },
+      {
+       "s": "M",
+       "t": "Well, it wasn't the cheapest – there were places for half the price. And it's actually a twenty-minute walk from the beach, which I didn't realise until we got there. But my cousin stayed there last summer and said the food was amazing, so I just booked it."
+      },
+      {
+       "s": "F",
+       "t": "And was it?"
+      },
+      {
+       "s": "M",
+       "t": "Better than amazing."
+      }
+     ],
+     "explanation": "His cousin stayed there and praised the food. It wasn't cheap, and it was twenty minutes from the beach."
+    },
+    {
+     "context": "You hear a woman talking about learning to drive.",
+     "question": "What was her main problem?",
+     "options": [
+      "She couldn't afford many lessons.",
+      "She failed the theory test.",
+      "She was nervous in heavy traffic."
+     ],
+     "answer": 0,
+     "script": [
+      {
+       "s": "F",
+       "t": "People assume I found the driving itself difficult, but I was fine on busy roads, even in the city centre. And the theory test I passed first time. No, the issue was money. Lessons were thirty-five pounds each, and I was a student, so I could only manage one every two weeks. It took me nearly two years to be ready for the test."
+      }
+     ],
+     "explanation": "'The issue was money.' She was fine on busy roads and passed the theory test first time."
+    },
+    {
+     "context": "You hear two people talking about a new café.",
+     "question": "What do they both like about it?",
+     "options": [
+      "the prices",
+      "the cakes",
+      "the staff"
+     ],
+     "answer": 2,
+     "script": [
+      {
+       "s": "M",
+       "t": "Have you been to that new café on Bridge Street?"
+      },
+      {
+       "s": "F",
+       "t": "Yes, on Saturday. Lovely cakes – the best lemon cake I've ever had."
+      },
+      {
+       "s": "M",
+       "t": "I thought the cakes were a bit dry, to be honest. But the staff were so friendly."
+      },
+      {
+       "s": "F",
+       "t": "Weren't they? The waiter remembered my name the second time I went. Mind you, the prices…"
+      },
+      {
+       "s": "M",
+       "t": "I didn't think it was expensive at all."
+      }
+     ],
+     "explanation": "He praises the staff and she agrees ('Weren't they?'). They disagree about the cakes, and she doesn't like the prices."
+    }
+   ]
+  },
+  {
+   "id": "l1-2",
+   "title": "Set 2",
+   "extracts": [
+    {
+     "context": "You hear a man talking about moving house.",
+     "question": "Why did he move?",
+     "options": [
+      "His neighbours were noisy.",
+      "He needed more space.",
+      "He wanted to be closer to work."
+     ],
+     "answer": 1,
+     "script": [
+      {
+       "s": "M",
+       "t": "Everyone thinks I moved because of the neighbours. And yes, they had parties every weekend, but honestly, I got used to that. And my new place is actually further from the office. The real reason was the baby. We were in a one-bedroom flat, and once she arrived we were literally falling over each other. We needed a garden and a second bedroom."
+      }
+     ],
+     "explanation": "'The real reason was the baby… We needed a garden and a second bedroom.' He got used to the neighbours, and the new place is further from work."
+    },
+    {
+     "context": "You hear two friends talking about a concert.",
+     "question": "How does the woman feel about the concert being cancelled?",
+     "options": [
+      "worried about getting her money back",
+      "annoyed with the singer",
+      "relieved"
+     ],
+     "answer": 2,
+     "script": [
+      {
+       "s": "M",
+       "t": "Did you hear? The concert on Friday's been cancelled. The singer's lost her voice."
+      },
+      {
+       "s": "F",
+       "t": "Oh, poor thing. I mean, I'm a bit disappointed, but to be honest I wasn't feeling great about going anyway – I've got so much work this week. This actually gives me the evening to finish my report."
+      },
+      {
+       "s": "M",
+       "t": "You don't sound very sorry!"
+      },
+      {
+       "s": "F",
+       "t": "Well, I'll get my money back, so…"
+      }
+     ],
+     "explanation": "She now has time to finish her report – she is relieved. She feels sorry for the singer and knows she'll get a refund."
+    },
+    {
+     "context": "You hear a teacher talking to her class.",
+     "question": "What is she doing?",
+     "options": [
+      "announcing a new deadline for an essay",
+      "explaining a change to the timetable",
+      "giving instructions for an exam"
+     ],
+     "answer": 1,
+     "script": [
+      {
+       "s": "F",
+       "t": "Right, before you go – just a quick word about next week. I know I said the essay was due on Monday, and that hasn't changed, so please don't ask. But Tuesday's lesson will now be in the morning instead of the afternoon, because the hall's needed for the exams. So that's nine o'clock, room fourteen. Don't come at two, because nobody will be there."
+      }
+     ],
+     "explanation": "Tuesday's lesson moves from the afternoon to nine o'clock. The essay deadline 'hasn't changed', and the exams only explain why."
+    },
+    {
+     "context": "You hear a man talking about a novel.",
+     "question": "What did he like most about it?",
+     "options": [
+      "the setting",
+      "the humour",
+      "the characters"
+     ],
+     "answer": 2,
+     "script": [
+      {
+       "s": "M",
+       "t": "I picked it up because everyone said it was hilarious, and there are a few funny moments, but that's not what stayed with me. It's set on a tiny Scottish island, which is beautifully described, but what really got me were the people. The old fisherman and his granddaughter – I felt like I knew them. I actually missed them when I finished."
+      }
+     ],
+     "explanation": "'What really got me were the people.' The humour and the island are mentioned, but with 'but'."
+    },
+    {
+     "context": "You hear two friends talking about getting fit.",
+     "question": "What does the man decide to do?",
+     "options": [
+      "cycle to work",
+      "go running with his friend",
+      "join a gym"
+     ],
+     "answer": 0,
+     "script": [
+      {
+       "s": "M",
+       "t": "I really need to get fitter. I was thinking of joining that new gym."
+      },
+      {
+       "s": "F",
+       "t": "Gyms are so expensive, though, and you never go. Remember last time? Why not cycle to work? It's only five kilometres, and you'd save on bus fares."
+      },
+      {
+       "s": "M",
+       "t": "In this weather?"
+      },
+      {
+       "s": "F",
+       "t": "It's only rain! Or, if you really want company, I'd go running with you – but you hate running."
+      },
+      {
+       "s": "M",
+       "t": "I do. Okay, I'll try the bike."
+      }
+     ],
+     "explanation": "'Okay, I'll try the bike.' The gym was his first idea, and running was her offer, which he rejects."
+    },
+    {
+     "context": "You hear a woman talking about a visit to a science museum.",
+     "question": "What surprised her?",
+     "options": [
+      "how big the museum was",
+      "how interactive the exhibits were",
+      "how crowded it was"
+     ],
+     "answer": 1,
+     "script": [
+      {
+       "s": "F",
+       "t": "I'd read that it was the biggest science museum in the country, so I expected it to be huge, and it was. I'd also expected it to be busy, being half-term, and it was absolutely packed. What I hadn't expected was that you could touch everything – there were experiments to try in every room. My kids didn't want to leave."
+      }
+     ],
+     "explanation": "'What I hadn't expected was that you could touch everything.' She expected the size and the crowds."
+    },
+    {
+     "context": "You hear a man phoning an online shop.",
+     "question": "What is the problem with his order?",
+     "options": [
+      "It was damaged.",
+      "It is the wrong size.",
+      "It arrived late."
+     ],
+     "answer": 1,
+     "script": [
+      {
+       "s": "M",
+       "t": "Hello, I'm calling about an order I received yesterday – a pair of walking boots. They arrived on time, and they're in perfect condition, beautifully packed. It's just that I ordered a forty-three and these are a forty-one. I can't even get my foot in. Can I send them back and get the right ones?"
+      }
+     ],
+     "explanation": "He ordered size 43 and got 41. They arrived on time and in perfect condition."
+    },
+    {
+     "context": "You hear two students talking about a project.",
+     "question": "What do they agree to do?",
+     "options": [
+      "meet in the library",
+      "ask the teacher for more time",
+      "share out the work"
+     ],
+     "answer": 2,
+     "script": [
+      {
+       "s": "F",
+       "t": "We're never going to finish this by Friday."
+      },
+      {
+       "s": "M",
+       "t": "Should we ask Mr Davies for an extension?"
+      },
+      {
+       "s": "F",
+       "t": "He said no extensions, remember? I think we just need to split it. You do the research on transport, I'll write up the survey results."
+      },
+      {
+       "s": "M",
+       "t": "Fair enough. And we can meet in the library on Thursday to put it together?"
+      },
+      {
+       "s": "F",
+       "t": "Thursday I can't, I'm working. Let's just do it online."
+      },
+      {
+       "s": "M",
+       "t": "Okay."
+      }
+     ],
+     "explanation": "She suggests splitting it and he says 'Fair enough'. She rejects the extension and the library meeting."
+    }
+   ]
+  },
+  {
+   "id": "l1-3",
+   "title": "Set 3",
+   "extracts": [
+    {
+     "context": "You hear a man talking about a trip to Iceland.",
+     "question": "What was he disappointed about?",
+     "options": [
+      "the weather",
+      "not seeing the northern lights",
+      "the food"
+     ],
+     "answer": 1,
+     "script": [
+      {
+       "s": "M",
+       "t": "Everybody warned me about the weather, but we were lucky – cold, but clear almost every day. The food was expensive, of course, but delicious. The one thing I'd really wanted to see was the northern lights, and they just didn't appear. Apparently the conditions weren't right. So that'll have to wait for another trip."
+      }
+     ],
+     "explanation": "The northern lights 'just didn't appear'. The weather was clear and the food delicious."
+    },
+    {
+     "context": "You hear two friends talking about a party.",
+     "question": "Why did the man leave the party early?",
+     "options": [
+      "He had an early start the next day.",
+      "He felt unwell.",
+      "He didn't know anyone there."
+     ],
+     "answer": 0,
+     "script": [
+      {
+       "s": "F",
+       "t": "You disappeared early last night! Weren't you enjoying it?"
+      },
+      {
+       "s": "M",
+       "t": "I was, actually. I didn't know many people, but everyone was really friendly. No, I had to be at the airport at six this morning for a work trip, so I needed some sleep."
+      },
+      {
+       "s": "F",
+       "t": "Oh, I thought you might be ill."
+      },
+      {
+       "s": "M",
+       "t": "No, I'm fine – just tired now!"
+      }
+     ],
+     "explanation": "He had to be at the airport at six. Not knowing people wasn't a problem, and he says he isn't ill."
+    },
+    {
+     "context": "You hear a woman talking about working from home.",
+     "question": "What does she like most about it?",
+     "options": [
+      "being able to concentrate",
+      "choosing her own hours",
+      "not having to travel to work"
+     ],
+     "answer": 0,
+     "script": [
+      {
+       "s": "F",
+       "t": "Working from home suits me. People always assume I love not having to commute, and that's nice, but I only lived fifteen minutes from the office anyway. And my hours aren't actually flexible – clients expect me online from nine to five. What I really value is the silence. In an open-plan office I could never focus properly on a difficult text."
+      }
+     ],
+     "explanation": "'What I really value is the silence' – she can focus. Her commute was short and her hours are fixed."
+    },
+    {
+     "context": "You hear two friends talking about a TV series.",
+     "question": "What do they agree about?",
+     "options": [
+      "the music",
+      "the length of the episodes",
+      "the quality of the acting"
+     ],
+     "answer": 2,
+     "script": [
+      {
+       "s": "M",
+       "t": "Have you started watching The Harbour?"
+      },
+      {
+       "s": "F",
+       "t": "I've seen the first three episodes. The acting's superb, especially the detective."
+      },
+      {
+       "s": "M",
+       "t": "Totally agree. She's brilliant. I wasn't sure about the music, though – it's a bit dramatic."
+      },
+      {
+       "s": "F",
+       "t": "Oh, I love the music! But the episodes are far too long."
+      },
+      {
+       "s": "M",
+       "t": "Are they? They're fifty minutes. That's normal."
+      }
+     ],
+     "explanation": "'The acting's superb' – 'Totally agree.' They disagree about the music and the length."
+    },
+    {
+     "context": "You hear a man giving advice about job interviews.",
+     "question": "What is his main advice?",
+     "options": [
+      "Prepare questions to ask the interviewer.",
+      "Dress formally.",
+      "Find out about the company."
+     ],
+     "answer": 0,
+     "script": [
+      {
+       "s": "M",
+       "t": "Of course you should find out about the company – everyone knows that. And dress smartly, although that matters less than people think these days. But the thing that really makes a difference, in my experience, is having good questions of your own at the end. When the interviewer says 'Anything you'd like to ask us?', most candidates say no. That's a wasted chance."
+      }
+     ],
+     "explanation": "'The thing that really makes a difference… is having good questions of your own.' The other tips are mentioned as obvious or less important."
+    },
+    {
+     "context": "You hear a woman talking about losing her keys.",
+     "question": "Where were her keys?",
+     "options": [
+      "in her car",
+      "in her coat",
+      "at her office"
+     ],
+     "answer": 2,
+     "script": [
+      {
+       "s": "F",
+       "t": "I spent the whole morning looking for my keys. I emptied my bag, checked every coat pocket, even went back to the car in case I'd dropped them on the seat. Nothing. I was about to call a locksmith when my colleague texted: 'Are these yours?' with a photo. I'd left them on my desk at work the day before."
+      }
+     ],
+     "explanation": "She left them 'on my desk at work'. She checked her coat and car but found nothing."
+    },
+    {
+     "context": "You hear two neighbours talking about a new road.",
+     "question": "What is the man worried about?",
+     "options": [
+      "the children's safety",
+      "the cost to residents",
+      "the noise"
+     ],
+     "answer": 0,
+     "script": [
+      {
+       "s": "F",
+       "t": "Have you heard they're building a new road behind the school?"
+      },
+      {
+       "s": "M",
+       "t": "Yes. People keep complaining about the noise, but I don't mind that, we're far enough away. And the council says it won't cost us anything extra. What bothers me is that the children will have to cross it to get to school, and there's no crossing planned."
+      }
+     ],
+     "explanation": "'What bothers me is that the children will have to cross it.' He doesn't mind the noise, and there's no extra cost."
+    },
+    {
+     "context": "You hear a man talking about a football match.",
+     "question": "How did he feel about the result?",
+     "options": [
+      "indifferent",
+      "astonished",
+      "disappointed"
+     ],
+     "answer": 1,
+     "script": [
+      {
+       "s": "M",
+       "t": "We were all expecting our team to lose heavily – they were bottom of the league and the other team hadn't lost all season. So when we scored in the last minute and won, I just couldn't believe it. I'm not even a big fan, but I was jumping up and down like a child."
+      }
+     ],
+     "explanation": "'I just couldn't believe it' = astonished. He isn't a big fan, but he was jumping up and down, so he wasn't indifferent."
+    }
+   ]
+  },
+  {
+   "id": "l1-4",
+   "title": "Set 4",
+   "extracts": [
+    {
+     "context": "You hear two friends talking about a birthday cake.",
+     "question": "What went wrong?",
+     "options": [
+      "He didn't bake it for long enough.",
+      "The oven was too hot.",
+      "He used the wrong ingredient."
+     ],
+     "answer": 2,
+     "script": [
+      {
+       "s": "F",
+       "t": "How did the birthday cake turn out?"
+      },
+      {
+       "s": "M",
+       "t": "Disaster. I followed the recipe exactly – the right temperature, the full forty minutes…"
+      },
+      {
+       "s": "F",
+       "t": "So what happened?"
+      },
+      {
+       "s": "M",
+       "t": "I used salt instead of sugar. They're in identical jars. It looked perfect and tasted horrible."
+      }
+     ],
+     "explanation": "'I used salt instead of sugar.' The temperature and time were right."
+    },
+    {
+     "context": "You hear a woman talking about volunteering at an animal shelter.",
+     "question": "Why did she start volunteering?",
+     "options": [
+      "because a friend asked her to",
+      "to make new friends",
+      "to get experience for a future career"
+     ],
+     "answer": 2,
+     "script": [
+      {
+       "s": "F",
+       "t": "A lot of people volunteer to make friends, and I have made some lovely friends at the animal shelter. But that's not why I started. I want to be a vet, and every university I applied to said I needed practical experience with animals. So really, it was for my application. Now I'd do it anyway."
+      }
+     ],
+     "explanation": "She wants to be a vet and needed practical experience. Making friends is mentioned, but 'that's not why I started'."
+    },
+    {
+     "context": "You hear a man asking a colleague for help.",
+     "question": "What does he want her to do?",
+     "options": [
+      "lead a meeting",
+      "book a meeting room",
+      "take notes at a meeting"
+     ],
+     "answer": 0,
+     "script": [
+      {
+       "s": "M",
+       "t": "Are you free at three? I've got that meeting with the clients."
+      },
+      {
+       "s": "F",
+       "t": "Do you need me to take notes again?"
+      },
+      {
+       "s": "M",
+       "t": "No, Sam's doing that. The thing is, I've lost my voice – listen to me. I wondered if you'd run it instead. You know the project as well as I do."
+      },
+      {
+       "s": "F",
+       "t": "Oh! Okay, sure. Is the room booked?"
+      },
+      {
+       "s": "M",
+       "t": "Yes, all done."
+      }
+     ],
+     "explanation": "'I wondered if you'd run it instead.' Sam is taking notes and the room is already booked."
+    },
+    {
+     "context": "You hear a man talking about wildlife photography.",
+     "question": "What does he find most difficult?",
+     "options": [
+      "getting up early",
+      "carrying heavy equipment",
+      "the long periods of waiting"
+     ],
+     "answer": 2,
+     "script": [
+      {
+       "s": "M",
+       "t": "Wildlife photography isn't for everyone. The equipment's heavy, sure, but you get used to that. And I don't mind early mornings – I'm usually up at five anyway. What I still find hard, after ten years, is the waiting. You can sit in a cold hide for six hours and see nothing at all."
+      }
+     ],
+     "explanation": "'What I still find hard… is the waiting.' He's used to the equipment and doesn't mind early mornings."
+    },
+    {
+     "context": "You hear two friends planning a weekend away.",
+     "question": "Where do they decide to go?",
+     "options": [
+      "to the beach",
+      "to the city",
+      "to the mountains"
+     ],
+     "answer": 1,
+     "script": [
+      {
+       "s": "F",
+       "t": "So, beach or mountains this weekend?"
+      },
+      {
+       "s": "M",
+       "t": "The forecast says rain on the coast all weekend."
+      },
+      {
+       "s": "F",
+       "t": "Mountains, then? Oh, wait – the road's closed for repairs. I read it this morning."
+      },
+      {
+       "s": "M",
+       "t": "Then let's stay in the city. There's that exhibition you wanted to see."
+      },
+      {
+       "s": "F",
+       "t": "Perfect."
+      }
+     ],
+     "explanation": "Rain rules out the beach and a closed road rules out the mountains, so they stay in the city."
+    },
+    {
+     "context": "You hear a woman talking about her new phone.",
+     "question": "What does she dislike about it?",
+     "options": [
+      "its size",
+      "its camera",
+      "its battery"
+     ],
+     "answer": 0,
+     "script": [
+      {
+       "s": "F",
+       "t": "Everyone said the battery on this model was terrible, but honestly, it lasts me all day. The camera is amazing – the best I've ever had. My only complaint is that it's enormous. It doesn't fit in any of my pockets."
+      }
+     ],
+     "explanation": "'My only complaint is that it's enormous.' The battery lasts all day and the camera is amazing."
+    },
+    {
+     "context": "You hear a man talking about an Italian course.",
+     "question": "Why did he stop going to the classes?",
+     "options": [
+      "His working hours changed.",
+      "The course was too expensive.",
+      "The level was wrong for him."
+     ],
+     "answer": 0,
+     "script": [
+      {
+       "s": "M",
+       "t": "I really enjoyed the Italian classes, and they weren't expensive at all. And the level was perfect. But then I got a new job with a different shift pattern, and the classes were on Tuesday evenings, which is when I'm working now. I'm hoping to go back in September."
+      }
+     ],
+     "explanation": "His new job means he works on Tuesday evenings. The price and level were fine."
+    },
+    {
+     "context": "You hear two colleagues talking about their new manager.",
+     "question": "What is the woman's opinion of the manager?",
+     "options": [
+      "She is too strict.",
+      "She is similar to the previous manager.",
+      "She is a good listener."
+     ],
+     "answer": 2,
+     "script": [
+      {
+       "s": "M",
+       "t": "What do you think of the new manager?"
+      },
+      {
+       "s": "F",
+       "t": "Well, everyone says she's strict, and I suppose she is. But I don't mind that. What I like is that she actually listens. Our old manager never asked anyone's opinion."
+      },
+      {
+       "s": "M",
+       "t": "I haven't really spoken to her yet."
+      }
+     ],
+     "explanation": "'What I like is that she actually listens.' She doesn't mind the strictness, and the old manager was different."
+    }
+   ]
+  }
+ ]
+}

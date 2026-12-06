@@ -1,0 +1,570 @@
+{
+ "part": 2,
+ "title": "Open cloze",
+ "items": [
+  {
+   "id": "p2-01",
+   "tags": [
+    "linkers"
+   ],
+   "text": "___ it was raining, we went for a long walk.",
+   "answers": [
+    "although",
+    "though",
+    "while",
+    "whilst"
+   ],
+   "explanation": "A contrast linker followed by a clause: although (or though / while). 'Despite' would need a noun or -ing."
+  },
+  {
+   "id": "p2-02",
+   "tags": [
+    "unless"
+   ],
+   "text": "I'm scared of the dark, so I won't go into the cellar ___ you come with me.",
+   "answers": [
+    "unless"
+   ],
+   "explanation": "Unless = if … not. I won't go if you don't come with me."
+  },
+  {
+   "id": "p2-03",
+   "tags": [
+    "linkers"
+   ],
+   "text": "___ the heavy traffic, we arrived on time.",
+   "answers": [
+    "despite",
+    "notwithstanding"
+   ],
+   "explanation": "Despite + noun phrase shows contrast. 'Although' would need a subject and verb."
+  },
+  {
+   "id": "p2-04",
+   "tags": [
+    "linkers"
+   ],
+   "text": "She went to work in ___ of her terrible cold.",
+   "answers": [
+    "spite"
+   ],
+   "explanation": "In spite of = despite."
+  },
+  {
+   "id": "p2-05",
+   "tags": [
+    "such/so"
+   ],
+   "text": "It was ___ a hot day that we went to the beach.",
+   "answers": [
+    "such"
+   ],
+   "explanation": "Such + a + adjective + noun + that."
+  },
+  {
+   "id": "p2-06",
+   "tags": [
+    "such/so"
+   ],
+   "text": "The test was ___ difficult that nobody passed.",
+   "answers": [
+    "so"
+   ],
+   "explanation": "So + adjective (no noun) + that."
+  },
+  {
+   "id": "p2-07",
+   "tags": [
+    "such/so"
+   ],
+   "text": "They are ___ kind people that everyone likes them.",
+   "answers": [
+    "such"
+   ],
+   "explanation": "Such + adjective + plural noun (no 'a')."
+  },
+  {
+   "id": "p2-08",
+   "tags": [
+    "since/for"
+   ],
+   "text": "I've lived in this town ___ 2019.",
+   "answers": [
+    "since"
+   ],
+   "explanation": "Since + a point in time; for + a period of time."
+  },
+  {
+   "id": "p2-09",
+   "tags": [
+    "since/for"
+   ],
+   "text": "I've known her ___ more than ten years.",
+   "answers": [
+    "for"
+   ],
+   "explanation": "For + a period of time (ten years)."
+  },
+  {
+   "id": "p2-10",
+   "tags": [
+    "relative pronouns"
+   ],
+   "text": "She's the woman ___ car was stolen last week.",
+   "answers": [
+    "whose"
+   ],
+   "explanation": "Whose shows possession in a relative clause: her car → whose car."
+  },
+  {
+   "id": "p2-11",
+   "tags": [
+    "linkers"
+   ],
+   "text": "Neither Tom ___ his sister could swim.",
+   "answers": [
+    "nor"
+   ],
+   "explanation": "Neither … nor is a fixed pair."
+  },
+  {
+   "id": "p2-12",
+   "tags": [
+    "adverbs"
+   ],
+   "text": "He hasn't finished his homework ___, so he can't go out.",
+   "answers": [
+    "yet"
+   ],
+   "explanation": "Yet goes at the end of negative present perfect sentences."
+  },
+  {
+   "id": "p2-13",
+   "tags": [
+    "be used to",
+    "prepositions"
+   ],
+   "text": "I'm not used ___ getting up so early.",
+   "answers": [
+    "to"
+   ],
+   "explanation": "Be used to + -ing: 'to' is a preposition here."
+  },
+  {
+   "id": "p2-14",
+   "tags": [
+    "prepositions"
+   ],
+   "text": "We arrived ___ the airport two hours before the flight.",
+   "answers": [
+    "at"
+   ],
+   "explanation": "Arrive at a building or place; arrive in a city or country."
+  },
+  {
+   "id": "p2-15",
+   "tags": [
+    "prepositions"
+   ],
+   "text": "She's very interested ___ learning Chinese.",
+   "answers": [
+    "in"
+   ],
+   "explanation": "Interested in + noun or -ing."
+  },
+  {
+   "id": "p2-16",
+   "tags": [
+    "prepositions"
+   ],
+   "text": "Whether we go or not depends ___ the weather.",
+   "answers": [
+    "on",
+    "upon"
+   ],
+   "explanation": "Depend on (or upon). Spanish speakers often say 'depend of' – that is wrong."
+  },
+  {
+   "id": "p2-17",
+   "tags": [
+    "prepositions"
+   ],
+   "text": "He apologised ___ being late again.",
+   "answers": [
+    "for"
+   ],
+   "explanation": "Apologise (to someone) for + -ing."
+  },
+  {
+   "id": "p2-18",
+   "tags": [
+    "passive",
+    "prepositions"
+   ],
+   "text": "The book was written ___ a famous scientist.",
+   "answers": [
+    "by"
+   ],
+   "explanation": "In the passive, the person who does the action is introduced with 'by'."
+  },
+  {
+   "id": "p2-19",
+   "tags": [
+    "conditionals"
+   ],
+   "text": "___ I had known about the problem, I would have helped.",
+   "answers": [
+    "if"
+   ],
+   "explanation": "Third conditional: If + past perfect, would have + past participle."
+  },
+  {
+   "id": "p2-20",
+   "tags": [
+    "linkers"
+   ],
+   "text": "You'd better take a coat, ___ you'll be cold.",
+   "answers": [
+    "or",
+    "otherwise"
+   ],
+   "explanation": "Or / otherwise = if not, introducing a consequence."
+  },
+  {
+   "id": "p2-21",
+   "tags": [
+    "rather than/instead of"
+   ],
+   "text": "I'd rather walk ___ take the bus.",
+   "answers": [
+    "than"
+   ],
+   "explanation": "Would rather + verb + than + verb."
+  },
+  {
+   "id": "p2-22",
+   "tags": [
+    "comparatives"
+   ],
+   "text": "She speaks English as well ___ French.",
+   "answers": [
+    "as"
+   ],
+   "explanation": "As well as = and also."
+  },
+  {
+   "id": "p2-23",
+   "tags": [
+    "prepositions"
+   ],
+   "text": "There's no point ___ arguing about it now.",
+   "answers": [
+    "in"
+   ],
+   "explanation": "There's no point in + -ing."
+  },
+  {
+   "id": "p2-24",
+   "tags": [
+    "question words"
+   ],
+   "text": "Do you know ___ time the last train leaves?",
+   "answers": [
+    "what"
+   ],
+   "explanation": "What time … is the normal question phrase."
+  },
+  {
+   "id": "p2-25",
+   "tags": [
+    "articles"
+   ],
+   "text": "He's ___ tallest boy in the class.",
+   "answers": [
+    "the"
+   ],
+   "explanation": "Superlatives take 'the'."
+  },
+  {
+   "id": "p2-26",
+   "tags": [
+    "articles"
+   ],
+   "text": "She plays ___ piano beautifully.",
+   "answers": [
+    "the"
+   ],
+   "explanation": "Play + the + musical instrument."
+  },
+  {
+   "id": "p2-27",
+   "tags": [
+    "articles"
+   ],
+   "text": "My father is ___ engineer.",
+   "answers": [
+    "an"
+   ],
+   "explanation": "Jobs need a/an in English (Spanish omits it). 'Engineer' starts with a vowel sound, so 'an'."
+  },
+  {
+   "id": "p2-28",
+   "tags": [
+    "articles"
+   ],
+   "text": "I've never been to ___ United States.",
+   "answers": [
+    "the"
+   ],
+   "explanation": "Country names with States, Kingdom or Republic take 'the'."
+  },
+  {
+   "id": "p2-29",
+   "tags": [
+    "auxiliaries"
+   ],
+   "text": "___ you mind if I opened the window?",
+   "answers": [
+    "would"
+   ],
+   "explanation": "Would you mind if + past simple is a polite request. 'Do you mind' would take the present: if I open."
+  },
+  {
+   "id": "p2-30",
+   "tags": [
+    "auxiliaries",
+    "inversion"
+   ],
+   "text": "Not only ___ she sing, but she also plays the guitar.",
+   "answers": [
+    "does",
+    "can"
+   ],
+   "explanation": "After 'not only' at the start, use question word order: not only does/can she sing."
+  },
+  {
+   "id": "p2-31",
+   "tags": [
+    "auxiliaries"
+   ],
+   "text": "I didn't like the film, and ___ did my sister.",
+   "answers": [
+    "neither",
+    "nor"
+   ],
+   "explanation": "Neither/nor + auxiliary + subject agrees with a negative statement."
+  },
+  {
+   "id": "p2-32",
+   "tags": [
+    "auxiliaries",
+    "inversion"
+   ],
+   "text": "Hardly ___ we sat down when the phone rang.",
+   "answers": [
+    "had"
+   ],
+   "explanation": "Hardly had + subject + past participle … when: a past perfect inversion."
+  },
+  {
+   "id": "p2-33",
+   "tags": [
+    "too/enough"
+   ],
+   "text": "It was ___ late to catch the last bus, so we took a taxi.",
+   "answers": [
+    "too"
+   ],
+   "explanation": "Too + adjective + to-infinitive = more than is possible."
+  },
+  {
+   "id": "p2-34",
+   "tags": [
+    "too/enough"
+   ],
+   "text": "He isn't old ___ to vote.",
+   "answers": [
+    "enough"
+   ],
+   "explanation": "Adjective + enough + to-infinitive."
+  },
+  {
+   "id": "p2-35",
+   "tags": [
+    "linkers"
+   ],
+   "text": "As ___ as you're careful, you can borrow my bike.",
+   "answers": [
+    "long"
+   ],
+   "explanation": "As long as = only if."
+  },
+  {
+   "id": "p2-36",
+   "tags": [
+    "relative pronouns"
+   ],
+   "text": "The house, ___ was built in 1850, is now a museum.",
+   "answers": [
+    "which"
+   ],
+   "explanation": "Non-defining relative clauses (with commas) use 'which' for things, never 'that'."
+  },
+  {
+   "id": "p2-37",
+   "tags": [
+    "quantifiers"
+   ],
+   "text": "I've got very ___ money left – just two euros.",
+   "answers": [
+    "little"
+   ],
+   "explanation": "Very little + uncountable noun = almost none."
+  },
+  {
+   "id": "p2-38",
+   "tags": [
+    "passive"
+   ],
+   "text": "The children were made ___ tidy their rooms.",
+   "answers": [
+    "to"
+   ],
+   "explanation": "Active: make someone do. Passive: be made TO do."
+  },
+  {
+   "id": "p2-39",
+   "tags": [
+    "prepositions"
+   ],
+   "text": "She succeeded ___ passing the exam at the first attempt.",
+   "answers": [
+    "in"
+   ],
+   "explanation": "Succeed in + -ing."
+  },
+  {
+   "id": "p2-40",
+   "tags": [
+    "auxiliaries"
+   ],
+   "text": "By the time we arrived, the film ___ already started.",
+   "answers": [
+    "had"
+   ],
+   "explanation": "Past perfect: an action finished before another past action."
+  },
+  {
+   "id": "p2-41",
+   "tags": [
+    "passive",
+    "auxiliaries"
+   ],
+   "text": "The letter ___ sent yesterday, so it should arrive soon.",
+   "answers": [
+    "was",
+    "got"
+   ],
+   "explanation": "Past simple passive: was + past participle."
+  },
+  {
+   "id": "p2-42",
+   "tags": [
+    "wish"
+   ],
+   "text": "I wish you ___ stop interrupting me!",
+   "answers": [
+    "would"
+   ],
+   "explanation": "Wish + would complains about someone else's annoying behaviour."
+  },
+  {
+   "id": "p2-43",
+   "tags": [
+    "linkers"
+   ],
+   "text": "___ hard he tried, he couldn't open the door.",
+   "answers": [
+    "however"
+   ],
+   "explanation": "However + adjective/adverb = no matter how."
+  },
+  {
+   "id": "p2-44",
+   "tags": [
+    "linkers"
+   ],
+   "text": "We stayed at home ___ of the storm.",
+   "answers": [
+    "because"
+   ],
+   "explanation": "Because of + noun gives a reason."
+  },
+  {
+   "id": "p2-45",
+   "tags": [
+    "prepositions"
+   ],
+   "text": "I'm really looking forward ___ seeing you.",
+   "answers": [
+    "to"
+   ],
+   "explanation": "Look forward to + -ing: 'to' is a preposition."
+  },
+  {
+   "id": "p2-46",
+   "tags": [
+    "prepositions"
+   ],
+   "text": "She's very good ___ maths.",
+   "answers": [
+    "at"
+   ],
+   "explanation": "Good at + subject or -ing."
+  },
+  {
+   "id": "p2-47",
+   "tags": [
+    "linkers"
+   ],
+   "text": "In ___ to the main course, there's a free dessert.",
+   "answers": [
+    "addition"
+   ],
+   "explanation": "In addition to = as well as."
+  },
+  {
+   "id": "p2-48",
+   "tags": [
+    "linkers"
+   ],
+   "text": "He left early in ___ to catch the first train.",
+   "answers": [
+    "order"
+   ],
+   "explanation": "In order to + base verb expresses purpose."
+  },
+  {
+   "id": "p2-49",
+   "tags": [
+    "fixed phrases"
+   ],
+   "text": "___ the end, we decided to stay at home.",
+   "answers": [
+    "in"
+   ],
+   "explanation": "In the end = finally, after some time. 'At the end' needs 'of something'."
+  },
+  {
+   "id": "p2-50",
+   "tags": [
+    "such/so"
+   ],
+   "text": "There were ___ many people that we couldn't move.",
+   "answers": [
+    "so"
+   ],
+   "explanation": "So many/much + noun + that. Such would need 'a lot of'."
+  }
+ ]
+}

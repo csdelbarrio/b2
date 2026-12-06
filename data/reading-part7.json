@@ -1,0 +1,149 @@
+{
+  "part": 7,
+  "sets": [
+    {
+      "id": "r7-1",
+      "title": "Never too late to play",
+      "intro": "Four adults describe learning a musical instrument.",
+      "question": "For questions 1–10, choose from the people (A–D). Which person…",
+      "texts": [
+        {"title":"Marta – piano","text":"I'd wanted to play the piano since I was about seven, when I heard a neighbour practising through the wall, but my parents simply couldn't afford lessons. So when I turned forty-five and my children left home, I bought a second-hand digital piano and started with an app. After six months I realised the app was teaching me to press the right keys without really understanding music, so I found a teacher. The biggest test came last summer, when my niece asked me to play at her wedding. I've never been so nervous in my life, and I made two obvious mistakes, but nobody seemed to care. What surprised me most is how learning has changed me. I used to be furious with myself for every small error at work. Now I treat a mistake the way my teacher does: as information about what to practise next."},
+        {"title":"Jamal – guitar","text":"My son started guitar lessons when he was twelve, and I'd sit in the next room listening. After a few months I thought, why not me? I couldn't afford lessons for both of us, so I taught myself from online videos. That was fine at first, but when I eventually took a few lessons, the teacher spent weeks correcting the way I held my left hand – a bad habit I'd developed by copying videos with nobody watching me. Breaking it was harder than learning something new. My son and I sometimes play together now, which is lovely, although he's much better than me and enjoys telling me so. People ask whether I'd like to join a band or play at a party. Honestly, no. The guitar is something I do for myself, on the sofa, when the house is quiet."},
+        {"title":"Helen – violin","text":"When I retired from teaching, I wanted something completely new, and for some reason I chose the violin – probably the hardest instrument to start late. For the first year the sound was dreadful. My neighbours were very polite about it, but eventually one of them left a note asking whether I could practise at a different time of day, which was fair enough. My fingers hurt and my neck ached, and I nearly gave up. What kept me going was joining an amateur orchestra for beginners. We're not very good, but we give a concert every spring and, more importantly, we go to the café together after every rehearsal. I've made more friends there than in twenty years of working. If I'm honest, the music is almost secondary to the company."},
+        {"title":"Ricardo – drums","text":"I work in air traffic control, which is about as stressful as jobs get, and a friend suggested I needed something physical to help me switch off after shifts. Running didn't appeal, so I tried drums instead. Hitting things turns out to be very effective. I bought an electronic kit, so I can practise with headphones at any hour without disturbing anyone. Because I like to know exactly where I stand, I decided to take the graded exams that music schools offer. I've passed three so far. Some people think exams take the fun out of music, but for me, seeing my progress on paper is part of the pleasure. I'd love to play in a band one day, but for now I just want to keep getting a little bit better."}
+      ],
+      "questions": [
+        {"q":"says learning has changed the way they react to their own mistakes?","answer":"A","explanation":"Marta used to be furious about errors at work; now a mistake is treated a mistake 'as information about what to practise next'."},
+        {"q":"received a complaint about the noise they made?","answer":"C","explanation":"A neighbour 'left a note asking whether I could practise at a different time of day'. Ricardo uses headphones so nobody is disturbed."},
+        {"q":"enjoys having clear evidence of their progress?","answer":"D","explanation":"'Seeing my progress on paper is part of the pleasure' – Ricardo takes graded exams."},
+        {"q":"was inspired by a family member who was learning?","answer":"B","explanation":"Jamal listened to a son's guitar lessons and thought 'why not me?'. Marta's family appears only later (the wedding)."},
+        {"q":"has no wish to play in front of other people?","answer":"B","explanation":"Asked about joining a band or playing at a party, Jamal says 'Honestly, no.' Ricardo would love to play in a band."},
+        {"q":"had wanted to learn since they were a child?","answer":"A","explanation":"Marta wanted to play 'since I was about seven', but the family couldn't pay for lessons."},
+        {"q":"took up the instrument to help them cope with their job?","answer":"D","explanation":"Ricardo needed 'something physical to help me switch off after shifts' in a stressful job."},
+        {"q":"found it hard to get rid of something they had learnt wrongly?","answer":"B","explanation":"Jamal's bad habit with the left hand: 'Breaking it was harder than learning something new.'"},
+        {"q":"values the people they play with more than the music itself?","answer":"C","explanation":"'The music is almost secondary to the company' – Helen's orchestra friends matter most."},
+        {"q":"performed at a family celebration?","answer":"A","explanation":"Marta played at a niece's wedding. Helen's orchestra gives public concerts, not a family event."}
+      ]
+    },
+    {
+      "id": "r7-2",
+      "title": "My gap year",
+      "intro": "Four young people talk about the year they took off between school and university.",
+      "question": "For questions 1–10, choose from the people (A–D). Which person…",
+      "texts": [
+        {"title":"Priya","text":"I spent nine months as a teaching assistant in a primary school in a village in Kenya. I'd been planning to study law, mainly because my parents are both lawyers and it seemed the obvious path. But after a few weeks of helping children learn to read, I realised I was happiest in a classroom. I contacted the university and changed my application to education, which my parents accepted more calmly than I'd feared. The hardest part came at the end. Coming home was much more difficult than leaving. Everything felt too fast and too comfortable, and for the first month I found it hard to talk to friends who hadn't shared the experience. I'd go back tomorrow if I could."},
+        {"title":"Tom","text":"I'd always loved skiing, so I got a job cleaning chalets in a resort in the French Alps. My parents thought I was wasting a year and told me so, repeatedly, until the day I left. The work was harder than I'd expected: I started at seven, finished at two, then skied all afternoon and was exhausted by nine. But by the end of the season my French was good enough to argue with the bakery staff, which my school lessons had never managed. The money, sadly, didn't last. Wages were low and everything in the resort was expensive, so by March I was eating pasta every night and borrowing from friends. Still, my parents admit now that I came back more mature, which I'll take as a compliment."},
+        {"title":"Lucía","text":"I travelled alone through six countries in South-East Asia with a backpack and a very loose plan. The first week, honestly, I was terrified. I didn't know anyone, I couldn't read any of the signs, and I spent a lot of time in my hostel room. Then, in Vietnam, my passport was stolen, and I had to spend four days dealing with the embassy and the police on my own. Strangely, that was the turning point. Once I'd solved a problem like that, I stopped being afraid of smaller things. I came home knowing I could look after myself, and I've been much more confident ever since. My parents say I'm a different person, though they still don't like hearing about the passport."},
+        {"title":"Ahmed","text":"I didn't go anywhere. I worked full-time at a supermarket near my house and lived with my parents, which meant I could save almost everything I earned. I won't pretend it was always easy. Watching friends post photos from beaches and mountains while I was stacking shelves made me quite envious at times. But by September I had enough to pay for my first year at university without taking out a loan. I also used my evenings to teach myself programming with free online courses, which turned out to be the best decision I made. It got me a well-paid summer job with a software company, and I'm planning to work there again next year."}
+      ],
+      "questions": [
+        {"q":"felt jealous of what other people were doing?","answer":"D","explanation":"Ahmed felt 'quite envious' watching friends' holiday photos."},
+        {"q":"changed their plans for what to study?","answer":"A","explanation":"Priya switched the university application from law to education."},
+        {"q":"says a difficult experience made them less afraid?","answer":"C","explanation":"After dealing with the stolen passport, Lucía 'stopped being afraid of smaller things'. Tom became 'more mature', not less afraid."},
+        {"q":"had family who disapproved of their plans?","answer":"B","explanation":"Tom's parents 'thought I was wasting a year and told me so'. Priya's parents accepted the change calmly."},
+        {"q":"found it hard to settle back into life at home?","answer":"A","explanation":"'Coming home was much more difficult than leaving' for Priya."},
+        {"q":"learnt a skill that led to paid work?","answer":"D","explanation":"Ahmed's self-taught programming 'got me a well-paid summer job'."},
+        {"q":"ran short of money?","answer":"B","explanation":"Tom's money 'didn't last' and by March Tom was borrowing from friends."},
+        {"q":"had to deal with officials without help?","answer":"C","explanation":"Lucía spent four days with 'the embassy and the police on my own'."},
+        {"q":"made progress in a foreign language?","answer":"B","explanation":"Tom's French became 'good enough to argue with the bakery staff'. Lucía couldn't even read the signs."},
+        {"q":"will not need to borrow money for their studies?","answer":"D","explanation":"Ahmed saved enough 'to pay for my first year at university without taking out a loan'."}
+      ]
+    },
+    {
+      "id": "r7-3",
+      "title": "Out of the city",
+      "intro": "Four people describe moving from a city to the countryside.",
+      "question": "For questions 1–10, choose from the people (A–D). Which person…",
+      "texts": [
+        {"title":"Sophie","text":"I'm a graphic designer, so in theory I can work from anywhere. In practice, 'anywhere' needs a decent internet connection, and for the first six months in our Welsh village mine kept disappearing in the middle of video calls with clients. I tried every possible solution, from signal boosters to working in the pub car park, before a new cable was finally laid along our road. People here are friendly, but I'd underestimated how long it would take to belong. For almost a year, I was 'the woman from London', and conversations in the shop stopped when I walked in. It was only when I joined the choir that things changed. Now I can't imagine living anywhere else, although I do occasionally miss being able to get a takeaway at midnight."},
+        {"title":"Karl","text":"When my wife and I retired, we sold our flat in Manchester and bought an old farmhouse that needed 'a bit of work'. That turned out to be an understatement. The renovation took two years and cost almost double what we'd budgeted, and there were moments when I wondered whether we'd made a terrible mistake. But we love it now. I'd never grown anything in my life, and I now produce most of our vegetables, after a great deal of trial and error and some advice from the farmer next door. The best surprise has been the family. Our grandchildren hardly came to see us in the city, but now they're here almost every school holiday, running around the fields."},
+        {"title":"Nadia","text":"We moved because we wanted the children to grow up with space and fresh air, and the local school has excellent results. It's been wonderful for them. It's been harder for my husband, who still works in the city and spends nearly two hours each way on the train. He says he uses the time to read, but I know he's tired. For me, the move was a chance to do something I'd talked about for years. I've always baked, and there was no bakery within ten miles, so I rented a small shop on the high street. It's hard work, but it's mine, and the queue on Saturday mornings goes out of the door."},
+        {"title":"Owen","text":"I grew up in this village and left at eighteen, convinced I'd never come back. Twenty years later, after my divorce, I did. Some things were exactly as I remembered: the church, the river, the same farmer driving the same tractor. Others were sadly different. The post office and the village shop had both closed, and half the houses were holiday homes, empty for most of the year. Rather than just complain, I got together with some neighbours, and we're now raising money to open a community shop run by volunteers. We've collected about half of what we need. It's given me a reason to stay and, for the first time in years, the feeling that I belong somewhere."}
+      ],
+      "questions": [
+        {"q":"spent much more than they had planned?","answer":"B","explanation":"The renovation 'cost almost double what we'd budgeted'."},
+        {"q":"has a family member with a long journey to work?","answer":"C","explanation":"Nadia's husband spends 'nearly two hours each way on the train'."},
+        {"q":"was disappointed by changes in a place they knew?","answer":"D","explanation":"Owen returned to the village of their childhood and found the shop and post office closed."},
+        {"q":"had technical problems that affected their work?","answer":"A","explanation":"Sophie's internet 'kept disappearing in the middle of video calls with clients'."},
+        {"q":"has started their own business?","answer":"C","explanation":"Nadia rented a shop and opened a bakery: 'it's mine'. Owen's shop will be run by volunteers for the community."},
+        {"q":"is now visited more often by relatives?","answer":"B","explanation":"Karl's grandchildren 'hardly came to see us in the city' but now come every holiday."},
+        {"q":"is helping to organise a project for the local community?","answer":"D","explanation":"Owen and some neighbours are raising money for a community shop."},
+        {"q":"found that it took a long time to be accepted?","answer":"A","explanation":"For almost a year Sophie was 'the woman from London' until she joined the choir."},
+        {"q":"has learnt to do something completely new?","answer":"B","explanation":"Karl had 'never grown anything' and now produces most of their vegetables. Nadia had always baked."},
+        {"q":"has gone back to the place where they grew up?","answer":"D","explanation":"Owen 'grew up in this village' and came back twenty years later."}
+      ]
+    },
+    {
+      "id": "r7-4",
+      "title": "Unusual jobs",
+      "intro": "Four people describe their unusual jobs.",
+      "question": "For questions 1–10, choose from the people (A–D). Which person…",
+      "texts": [
+        {"title":"Lena – food taster","text":"I answered an advert in the local paper for 'sensory panel members' without really knowing what it meant, and fifteen years later I'm the senior taster for a supermarket chain. People think it's a dream job: eating chocolate all day. In reality, a typical morning might involve tasting forty almost identical yoghurts before ten o'clock and writing precise notes on each one. It's careful, repetitive work. I also have to protect my sense of taste, which means no smoking, no very spicy food during the week and no strong coffee before a session. My friends find it hilarious that I bring my own plain crackers to parties."},
+        {"title":"Sam – voice actor","text":"For six years I went to auditions almost every week and heard 'no' almost every time. I was working in a call centre and starting to think I should give up when I finally got a small part in a video game – a guard who says three lines and then gets knocked out. That led to bigger roles. Most of my work happens alone in a tiny soundproof booth, with a director talking to me through headphones from another city. The strangest thing is that millions of people know my voice. I've been in shops where teenagers have turned round because they recognised it, then looked very confused when they saw an ordinary middle-aged man."},
+        {"title":"Iris – professional organiser","text":"When my mother moved into a care home, my brother and I had to clear her house, and it was one of the most emotional weeks of my life. Every object seemed to have a story attached. Afterwards, I realised that people need help with that process, not just a van and some boxes, and I started my business. Clients assume I'm there to tidy, and I am, but the real work is understanding why someone can't let go of things. A drawer full of old birthday cards isn't just clutter; it's a relationship. You have to be patient and very gentle. Occasionally, clients cry. Sometimes I do too."},
+        {"title":"Felix – drone pilot","text":"I fly camera drones for film and television. Before I could work professionally, I had to pass a theory exam and a practical flight test to get a commercial licence, and I have to renew it regularly. People imagine it's like playing a video game, but the safety rules are strict, especially near crowds. The biggest frustration is the weather. If the wind is too strong or it's raining heavily, we simply can't fly, and a whole day's filming can be cancelled. I travel constantly – last year I was away for over two hundred nights – which is exciting but hard on relationships."}
+      ],
+      "questions": [
+        {"q":"had many disappointments before becoming successful?","answer":"B","explanation":"Sam heard 'no' at auditions almost every week for six years."},
+        {"q":"needed an official qualification to do the job?","answer":"D","explanation":"Felix had to pass exams to get a commercial licence."},
+        {"q":"got the idea for the job from a personal experience?","answer":"C","explanation":"Clearing a parent's house made Iris realise people need help with the process."},
+        {"q":"has to avoid certain things in everyday life because of the job?","answer":"A","explanation":"Lena avoids smoking, very spicy food and strong coffee to protect the sense of taste."},
+        {"q":"is often away from home?","answer":"D","explanation":"Felix was away 'over two hundred nights' last year."},
+        {"q":"says the job is more repetitive than people imagine?","answer":"A","explanation":"People imagine eating chocolate all day; in fact it's forty almost identical yoghurts – 'careful, repetitive work'."},
+        {"q":"says the job requires an understanding of people's feelings?","answer":"C","explanation":"'The real work is understanding why someone can't let go of things.'"},
+        {"q":"can be identified by strangers without being seen?","answer":"B","explanation":"Teenagers in shops recognise Sam's voice before they see him."},
+        {"q":"started the job almost by chance?","answer":"A","explanation":"Lena answered an advert 'without really knowing what it meant'."},
+        {"q":"can be prevented from working by conditions outside their control?","answer":"D","explanation":"Strong wind or heavy rain means Felix 'simply can't fly'."}
+      ]
+    },
+    {
+      "id": "r7-5",
+      "title": "Museum reviews",
+      "intro": "A travel website reviews four museums in the same region.",
+      "question": "For questions 1–10, choose from the museums (A–D). Which review…",
+      "texts": [
+        {"title":"The Discovery Centre","text":"Children will love the Discovery Centre, where almost every exhibit has a button to press, a handle to turn or a screen to touch. The section on light and sound is particularly good, and the live demonstrations, held three times a day, are both funny and genuinely informative. Entry is free, which makes it an excellent choice for families on a budget, though donations are welcome. A word of warning: on Saturday and Sunday afternoons it can be so crowded that you'll queue for every exhibit, and the noise level is extraordinary. Go on a weekday morning if you can, when you'll have the place almost to yourself."},
+        {"title":"The Harbour Gallery","text":"Housed in a former sugar warehouse, the Harbour Gallery is worth a visit for the architecture alone. The architects kept the original iron columns and huge windows, and the light on a sunny afternoon is magical. The permanent collection, however, is rather small, and you could see all of it in an hour. Do pay the small extra charge for the audio guide, which is narrated by the artists themselves and adds a great deal to the experience. Tickets are for a fixed time, and weekend slots sell out days ahead, so book online before you go."},
+        {"title":"The Railway Museum","text":"Set in an old engine shed twenty kilometres outside the city, the Railway Museum is not easy to reach without a car; there is a bus, but only twice a day. Once there, though, it makes a great day out for all ages. Visitors are allowed to climb aboard several of the old locomotives and sit in a first-class carriage from 1910. There's no café, but there is a large covered area with tables where you can eat a packed lunch, and on fine days the grassy picnic area by the old platform is lovely. Allow at least three hours."},
+        {"title":"The Millbrook Heritage Room","text":"Don't expect anything grand from this tiny museum above the library in Millbrook. It is run entirely by local volunteers and opens only on Wednesday and Saturday afternoons, so check before you travel. What it lacks in size, it makes up for in character. The displays tell the story of the town's woollen mills through letters, photographs and objects donated by local families, and many of the volunteers are happy to share their own memories. When I visited, an eighty-year-old former mill worker showed me how a loom worked and told stories for half an hour."}
+      ],
+      "questions": [
+        {"q":"says the building is more impressive than what is shown inside?","answer":"B","explanation":"Worth a visit 'for the architecture alone', but the collection is 'rather small'."},
+        {"q":"mentions that visitors can get inside some of the exhibits?","answer":"C","explanation":"Visitors can 'climb aboard several of the old locomotives'."},
+        {"q":"says the museum is staffed by unpaid helpers?","answer":"D","explanation":"It is 'run entirely by local volunteers'."},
+        {"q":"suggests a particular time to visit to avoid crowds?","answer":"A","explanation":"'Go on a weekday morning if you can.' The Harbour Gallery review advises booking, not a quieter time."},
+        {"q":"recommends paying for something extra?","answer":"B","explanation":"'Do pay the small extra charge for the audio guide.'"},
+        {"q":"points out that the museum is difficult to reach by public transport?","answer":"C","explanation":"There is a bus 'only twice a day'."},
+        {"q":"states that visitors do not have to pay to get in?","answer":"A","explanation":"'Entry is free.' The other reviews don't say this."},
+        {"q":"warns that the museum is open on a limited number of days?","answer":"D","explanation":"It 'opens only on Wednesday and Saturday afternoons'."},
+        {"q":"says advance booking is necessary at certain times?","answer":"B","explanation":"'Weekend slots sell out days ahead, so book online before you go.'"},
+        {"q":"says that visitors can bring their own food?","answer":"C","explanation":"There's a covered area 'where you can eat a packed lunch' and a picnic area."}
+      ]
+    },
+    {
+      "id": "r7-6",
+      "title": "Learning English abroad",
+      "intro": "Four people describe learning English in an English-speaking country.",
+      "question": "For questions 1–10, choose from the people (A–D). Which person…",
+      "texts": [
+        {"title":"Yuki","text":"I spent a year in Dublin, living with an Irish family in the suburbs. For the first two or three months I hardly said a word. I understood more than people realised, but I was so afraid of making mistakes that I just smiled and nodded. Another difficulty was that everyday Irish English was very different from my textbooks. When my host mother said she was 'grand', or asked if I wanted 'a cuppa', I had no idea what she meant. Once I started writing these expressions down and asking about them, conversations became much easier. By the end of the year I was talking so much that my host father joked he preferred the quiet version of me."},
+        {"title":"Carlos","text":"I chose a summer course in Brighton because it was cheap and the website looked good. Unfortunately, more than half the students in my class were from Spain or Latin America, and during breaks we inevitably spoke Spanish. After two weeks I realised I was only practising my English for about three hours a day, in lessons. So I asked to move, and when the school said the other classes were the same, I left and enrolled at a smaller school in a different town, where I was the only Spanish speaker. It cost me extra money, but it was the best decision I made. In a month there, I improved more than in the previous three."},
+        {"title":"Anna","text":"I came to London for a summer and took a job in a busy café near a train station. I didn't take any classes at all. Instead, I learnt from the customers: hundreds of short conversations every day about coffee, the weather and the trains being late. It was exhausting at first, but incredibly effective. Not every customer was kind. One man laughed at my accent and repeated what I'd said in a silly voice. I was upset for days, but in the end it made me determined to work on my pronunciation. That was eight years ago. I now manage the café, I've married a Londoner, and I have no plans to go back."},
+        {"title":"Mehmet","text":"I moved to Edinburgh for six months specifically to prepare for the B2 First exam, which I needed for a university place. I studied hard, but I failed the first time by just a few marks – mostly because of the Reading paper, which I always ran out of time on. My teacher told me the best thing I could do was to read something in English for pleasure every single day, not just exam texts. I started with detective novels and moved on to newspapers. Three months later I took the exam again and passed comfortably. I tell everyone the same thing now: read, read and read some more. Then I went home and started my course in Ankara."}
+      ],
+      "questions": [
+        {"q":"was in a class with too many people who spoke their own language?","answer":"B","explanation":"More than half of Carlos's class spoke Spanish, so they spoke Spanish in breaks."},
+        {"q":"was too nervous to speak much at first?","answer":"A","explanation":"Yuki 'hardly said a word' because of fear of making mistakes."},
+        {"q":"did not pass an exam at the first attempt?","answer":"D","explanation":"Mehmet 'failed the first time by just a few marks'."},
+        {"q":"learnt mainly through contact with the public at work?","answer":"C","explanation":"Anna learnt 'from the customers' in the café and took no classes."},
+        {"q":"lived with a local family?","answer":"A","explanation":"Yuki lived 'with an Irish family in the suburbs'."},
+        {"q":"recommends a particular activity to other learners?","answer":"D","explanation":"'I tell everyone the same thing now: read, read and read some more.'"},
+        {"q":"has decided to stay in the country permanently?","answer":"C","explanation":"Anna manages the café, married a Londoner and has 'no plans to go back'. Mehmet went home."},
+        {"q":"changed to a different school?","answer":"B","explanation":"Carlos left and 'enrolled at a smaller school in a different town'."},
+        {"q":"had to learn informal expressions to understand people?","answer":"A","explanation":"Yuki didn't understand 'grand' or 'a cuppa' until Yuki started writing such expressions down."},
+        {"q":"was made fun of because of the way they spoke?","answer":"C","explanation":"A customer 'laughed at my accent and repeated what I'd said in a silly voice'."}
+      ]
+    }
+  ]
+}

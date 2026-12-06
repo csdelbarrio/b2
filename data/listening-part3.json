@@ -1,0 +1,57 @@
+{
+  "part": 3,
+  "sets": [
+    {
+      "id": "l3-1",
+      "title": "Choosing a career",
+      "context": "You will hear five people talking about why they chose their job. For questions 1–5, choose from the list (A–H) the main reason each speaker gives. Use the letters only once. There are three extra letters.",
+      "options": ["I wanted to work outdoors.","I was following a family tradition.","I wanted to help people.","It offered good opportunities to travel.","I was good at the subject at school.","I wanted to be my own boss.","It happened by chance.","The salary was attractive."],
+      "speakers": [
+        {"voice":"F","answer":2,"script":"People assume I became a nurse because my mother was one – and she was, and so was my grandmother – but honestly, that put me off at first. I didn't want to be predictable. What changed my mind was when my dad was in hospital and I saw how much difference the nurses made, to him and to all of us. I realised that was what I wanted: to make that kind of difference to people.","explanation":"She wanted 'to make that kind of difference to people'. The family of nurses actually 'put me off at first' (trap: B)."},
+        {"voice":"M","answer":6,"script":"I'd always loved being outside – I grew up on a farm – but I became a landscape architect almost by accident. I was studying engineering and took an optional course because it fitted my timetable. Within a week I knew I'd found what I wanted to do. If that timetable had been different, I'd be designing bridges now.","explanation":"'Almost by accident… because it fitted my timetable.' Loving the outdoors is mentioned but is not why he chose it (trap: A)."},
+        {"voice":"F2","answer":5,"script":"The money's good, I won't pretend otherwise, but that wasn't it. I'd worked for big companies for years and I was tired of asking permission for everything. Running my own accountancy firm means the decisions are mine, good or bad. I work longer hours than ever, but they're my hours.","explanation":"'The decisions are mine… they're my hours.' The money 'wasn't it' (trap: H)."},
+        {"voice":"M2","answer":3,"script":"I was hopeless at languages at school – I failed French twice. So it's funny that I now work as a tour guide and spend half the year abroad. The truth is, I chose it because I wanted to see the world without paying for it. The languages came later, out of necessity.","explanation":"'I wanted to see the world without paying for it.' He was hopeless at languages at school (trap: E)."},
+        {"voice":"F3","answer":4,"script":"My dad and my uncle are both plumbers, but nobody pushed me into it – they actually told me to go to university. I chose it because I loved the practical side of science. Physics was always my best subject, and plumbing is basically physics with water. I was the only girl in my class to get top marks in it.","explanation":"Physics 'was always my best subject'. Her family are plumbers, but 'nobody pushed me into it' (trap: B)."}
+      ]
+    },
+    {
+      "id": "l3-2",
+      "title": "Holidays that went wrong",
+      "context": "You will hear five people talking about a holiday that was spoilt. For questions 1–5, choose from the list (A–H) the main reason each speaker's holiday was spoilt. Use the letters only once. There are three extra letters.",
+      "options": ["The weather was terrible.","The accommodation was not as advertised.","Someone became ill.","Luggage went missing.","They missed a connection.","They fell out with a travel companion.","Something was stolen.","An event they planned to attend was cancelled."],
+      "speakers": [
+        {"voice":"M","answer":1,"script":"We'd booked a villa 'two minutes from the beach' with 'stunning sea views'. It was a twenty-minute drive from the beach and the view was of a car park. The weather was glorious all week, which almost made it worse – we spent a fortune on taxis just to get to the sea.","explanation":"The villa was far from the beach with a car park view, not as the advert said. The weather was 'glorious' (trap: A)."},
+        {"voice":"F","answer":5,"script":"My friend Jess and I had been planning this trip for a year. We'd been friends since primary school. But it turns out that being friends and travelling together are completely different things. She wanted to party every night; I wanted to see museums. By day four we weren't speaking, and we flew home separately. We're friends again now, just about.","explanation":"By day four they 'weren't speaking' and flew home separately."},
+        {"voice":"M2","answer":2,"script":"The flight was delayed by six hours, so of course we missed the ferry to the island. I assumed we'd lose a whole day, but the airline had already put us on a later boat and even paid for dinner. So that turned out fine. What ruined it was my son getting food poisoning on the second night. He was in bed for four days.","explanation":"His son's food poisoning 'ruined it'. Missing the ferry 'turned out fine' (trap: E)."},
+        {"voice":"F2","answer":7,"script":"We'd gone to Vienna specifically for a New Year's concert – tickets booked six months in advance. On the morning of the concert, we got an email: there was a problem with the heating in the concert hall and the performance was off. We got our money back, and Vienna was beautiful, even in the snow, but it wasn't the same.","explanation":"The concert they went for was called off. The snow didn't spoil anything – Vienna was 'beautiful, even in the snow' (trap: A)."},
+        {"voice":"M3","answer":6,"script":"I'm usually so careful. But on the second day in Rome someone took my wallet on the metro – cards, cash, everything. I had to borrow from my sister to get through the rest of the week and spent hours at the police station. My suitcase, ironically, was the one thing the airline didn't lose this time.","explanation":"His wallet was taken on the metro. His suitcase was not lost (trap: D)."}
+      ]
+    },
+    {
+      "id": "l3-3",
+      "title": "Learning something new online",
+      "context": "You will hear five people talking about a skill they learnt online. For questions 1–5, choose from the list (A–H) the main reason each speaker started. Use the letters only once. There are three extra letters.",
+      "options": ["I needed it for my job.","I wanted to save money.","I was inspired by someone I know.","I had a lot of free time because of an injury.","I wanted a challenge.","I wanted to impress someone.","I needed something to help me relax.","I wanted to connect with my family's past."],
+      "speakers": [
+        {"voice":"F","answer":3,"script":"I broke my leg skiing and was stuck on the sofa for two months. I'm not someone who can sit still, so I signed up for an online drawing course. I'd never drawn anything before. It turns out I'm not bad, and now it's what I do to unwind after work.","explanation":"She started because she was stuck on the sofa with a broken leg. Relaxing ('unwind') came later (trap: G)."},
+        {"voice":"M","answer":7,"script":"My grandparents came from Greece, but my dad never taught us the language. When my grandmother died, I found a box of her letters and couldn't read a single word. That's what made me start Greek lessons online. It's harder than I imagined, but every word feels like a link to her.","explanation":"Reading his grandmother's letters – a link to his family's past. It's harder than expected, but he didn't start for a challenge (trap: E)."},
+        {"voice":"F2","answer":0,"script":"Everyone at the office was suddenly expected to use this new design software. The company offered a two-day training course, but I learn better at my own pace, so I found an online course instead and did it in the evenings.","explanation":"Her office required everyone to use the new software."},
+        {"voice":"M2","answer":2,"script":"My neighbour, who's eighty, taught herself to play the ukulele from videos during the winter. If she could do that, I thought, so could I. She still plays better than me, mind you. Now we sometimes play together on her doorstep.","explanation":"'If she could do that… so could I' – he was inspired by his neighbour."},
+        {"voice":"M3","answer":1,"script":"Plumbers are so expensive round here, and after paying a fortune to have one tap fixed, I decided to learn to do basic repairs myself. I've watched hours of videos. My wife was very doubtful, but even she was impressed when I fixed the shower.","explanation":"He wanted to avoid paying plumbers. His wife was impressed, but that wasn't the reason (trap: F)."}
+      ]
+    },
+    {
+      "id": "l3-4",
+      "title": "A special place",
+      "context": "You will hear five people talking about a place that is special to them. For questions 1–5, choose from the list (A–H) what each speaker says about the place. Use the letters only once. There are three extra letters.",
+      "options": ["It reminds me of my childhood.","It's where I met my partner.","It's where I go to think things through.","It's where I achieved something important.","It has changed a great deal.","It's where I have my most creative ideas.","I only discovered it recently.","It's where I spend time with old friends."],
+      "speakers": [
+        {"voice":"M","answer":2,"script":"There's a bench at the top of the hill behind my house. I don't go there to meet anyone – in fact I usually hope it'll be empty. When I've got a decision to make, I walk up there and sit until I've worked it out. My best ideas for work? Those come in the shower, strangely.","explanation":"He goes there 'when I've got a decision to make'. His creative ideas come in the shower (trap: F)."},
+        {"voice":"F","answer":0,"script":"The swimming pool in my home town. I swam there every morning before school from the age of eight. Last year I went back for the first time in twenty years, and almost nothing had changed – the same tiles, the same smell of chlorine. I stood there and felt about ten years old again.","explanation":"It makes her feel 'about ten years old again'. 'Almost nothing had changed' (trap: E)."},
+        {"voice":"F2","answer":3,"script":"It's a small climbing wall in a sports centre. Not very glamorous. But it's where, after three years of trying, I finally climbed the hardest route in the building. I've climbed outdoors on real mountains since then, but that wall still means more to me.","explanation":"She 'finally climbed the hardest route' there after three years."},
+        {"voice":"M2","answer":7,"script":"A café in Lisbon where my old university friends and I meet up every year. People assume it's where I met my wife, because there's a photo of the two of us there on our wall at home, but we actually met at work. The café is about friendship – six of us, every October, for twenty years.","explanation":"He meets his university friends there every year. He met his wife at work (trap: B)."},
+        {"voice":"F3","answer":6,"script":"A tiny island off the west coast of Scotland. I only went there for the first time last spring, when a friend invited me to stay in her cottage. I'd lived in Scotland all my life and never even heard of it. Now I go whenever I can. It's the quietest place I've ever been.","explanation":"She went 'for the first time last spring'."}
+      ]
+    }
+  ]
+}
